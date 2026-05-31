@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.pixi/
+pixi.lock
+.pytest_cache/
+.coverage
+dist/
+build/
+*.egg

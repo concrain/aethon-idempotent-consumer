@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "aethon-idempotent-consumer"
+version = "0.1.0"
+description = "Consume-side idempotency — dedup + guard + snapshot gate function with transport adapters"
+requires-python = ">=3.13"
+dependencies = [
+    "redis>=5.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/aethon_idempotent_consumer"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]

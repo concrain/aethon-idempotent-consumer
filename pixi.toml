@@ -1,0 +1,26 @@
+[workspace]
+name = "aethon-idempotent-consumer"
+channels = ["conda-forge"]
+platforms = ["linux-64", "osx-arm64", "osx-64"]
+
+[dependencies]
+python = "3.13.*"
+
+[pypi-dependencies]
+aethon-idempotent-consumer = { path = ".", editable = true }
+redis = "==7.4.0"
+
+[tasks]
+test = "pytest tests/ -v --cov=aethon_idempotent_consumer --cov-report=term-missing --cov-fail-under=95"
+lint = "ruff check src/ tests/"
+typecheck = "pyright src/"
+
+[feature.dev.pypi-dependencies]
+pytest = ">=7.0"
+pytest-cov = "==7.1.0"
+fakeredis = { version = ">=2.21", extras = ["lua"] }
+ruff = ">=0.4"
+pyright = ">=1.1"
+
+[environments]
+default = { features = ["dev"], solve-group = "default" }
