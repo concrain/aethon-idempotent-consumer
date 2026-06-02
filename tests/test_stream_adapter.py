@@ -96,3 +96,70 @@ class TestProcessMessage:
         with pytest.raises(RuntimeError):
             h.process_message("DEV-1", "tid", "state:story:DEV-1")
         h.on_failure.assert_called_once()
+
+
+class TestEventKwarg:
+    """v0.2.0: event kwarg populates ctx.message."""
+
+    def _redis(self) -> MagicMock:
+        r = MagicMock()
+        r.set.return_value = True
+        r.get.return_value = None
+        r.hgetall.return_value = {"state": "in_progress"}
+        return r
+
+    def test_event_none_by_default(self) -> None:
+        r = self._redis()
+
+        class Recorder(StreamHandler):
+            ctx: HandlerContext | None = None
+
+            @property
+            def expected_state(self) -> str:
+                return "in_progress"
+
+            def handle(self, ctx: HandlerContext) -> None:
+                Recorder.ctx = ctx
+
+        h = Recorder(redis=r, guard_fn=lambda s: True)
+        h.process_message("DEV-1", "tid", "state:story:DEV-1")
+        assert Recorder.ctx is not None
+        assert Recorder.ctx.message is None
+
+    def test_event_passed_as_ctx_message(self) -> None:
+        r = self._redis()
+        event = {"step": "lint", "working_dir": "/tmp", "sha": "abc123"}
+
+        class Recorder(StreamHandler):
+            ctx: HandlerContext | None = None
+
+            @property
+            def expected_state(self) -> str:
+                return "in_progress"
+
+            def handle(self, ctx: HandlerContext) -> None:
+                Recorder.ctx = ctx
+
+        h = Recorder(redis=r, guard_fn=lambda s: True)
+        h.process_message("DEV-1", "tid", "state:story:DEV-1", event=event)
+        assert Recorder.ctx is not None
+        assert Recorder.ctx.message is event
+        assert Recorder.ctx.message["step"] == "lint"
+
+    def test_ctx_has_redis(self) -> None:
+        r = self._redis()
+
+        class Recorder(StreamHandler):
+            ctx: HandlerContext | None = None
+
+            @property
+            def expected_state(self) -> str:
+                return "in_progress"
+
+            def handle(self, ctx: HandlerContext) -> None:
+                Recorder.ctx = ctx
+
+        h = Recorder(redis=r, guard_fn=lambda s: True)
+        h.process_message("DEV-1", "tid", "state:story:DEV-1")
+        assert Recorder.ctx is not None
+        assert Recorder.ctx.redis is r

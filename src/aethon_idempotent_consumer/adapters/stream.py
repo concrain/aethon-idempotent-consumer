@@ -80,6 +80,8 @@ class StreamHandler(abc.ABC):
         story_id: str,
         trace_id: str,
         hash_key: str,
+        *,
+        event: dict | None = None,
     ) -> bool:
         """Full gate + handle cycle for Redis Streams.
 
@@ -87,6 +89,9 @@ class StreamHandler(abc.ABC):
             story_id: story identifier from stream entry.
             trace_id: trace identifier from stream entry.
             hash_key: Redis hash key for state snapshot.
+            event: optional stream event dict. When provided, passed as
+                ctx.message so handlers can access event-specific fields
+                (e.g. step, working_dir, sha for runner events).
 
         Returns:
             True if message was processed successfully.
@@ -119,6 +124,8 @@ class StreamHandler(abc.ABC):
             story_id=story_id,
             trace_id=trace_id,
             snapshot=snapshot,
+            redis=self._redis,
+            message=event,
         )
         try:
             self.handle(ctx)

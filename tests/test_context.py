@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from types import MappingProxyType
+from unittest.mock import MagicMock
 
 import pytest
 
@@ -34,3 +35,53 @@ class TestHandlerContext:
         assert ctx.story_id == "DEV-1"
         assert ctx.trace_id == "tid"
         assert ctx.snapshot["key"] == "val"
+
+
+class TestHandlerContextV020:
+    """v0.2.0 additions: redis and message fields with defaults."""
+
+    def test_backward_compat_three_fields(self) -> None:
+        snap = MappingProxyType({})
+        ctx = HandlerContext(story_id="DEV-1", trace_id="tid", snapshot=snap)
+        assert ctx.redis is None
+        assert ctx.message is None
+
+    def test_redis_field(self) -> None:
+        redis = MagicMock()
+        ctx = HandlerContext(
+            story_id="DEV-1",
+            trace_id="tid",
+            snapshot=MappingProxyType({}),
+            redis=redis,
+        )
+        assert ctx.redis is redis
+
+    def test_message_field(self) -> None:
+        body = {"event_type": "test", "story_id": "DEV-1"}
+        ctx = HandlerContext(
+            story_id="DEV-1",
+            trace_id="tid",
+            snapshot=MappingProxyType({}),
+            message=body,
+        )
+        assert ctx.message == body
+
+    def test_frozen_redis(self) -> None:
+        ctx = HandlerContext(
+            story_id="DEV-1",
+            trace_id="tid",
+            snapshot=MappingProxyType({}),
+            redis=MagicMock(),
+        )
+        with pytest.raises(AttributeError):
+            ctx.redis = None  # type: ignore[misc]
+
+    def test_frozen_message(self) -> None:
+        ctx = HandlerContext(
+            story_id="DEV-1",
+            trace_id="tid",
+            snapshot=MappingProxyType({}),
+            message={"key": "val"},
+        )
+        with pytest.raises(AttributeError):
+            ctx.message = None  # type: ignore[misc]

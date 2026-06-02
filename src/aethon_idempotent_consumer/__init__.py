@@ -1,5 +1,6 @@
 """aethon-idempotent-consumer: consume-side idempotency guards."""
 
+from aethon_idempotent_consumer.adapters.async_rmq import AsyncMessageHandler
 from aethon_idempotent_consumer.adapters.rmq import MessageHandler
 from aethon_idempotent_consumer.adapters.stream import StreamHandler
 from aethon_idempotent_consumer.context import HandlerContext
@@ -12,6 +13,7 @@ from aethon_idempotent_consumer.core import (
 )
 
 __all__ = [
+    "AsyncMessageHandler",
     "DLQRequired",
     "HandlerContext",
     "MAX_RETRIES",
