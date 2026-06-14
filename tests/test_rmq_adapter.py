@@ -20,6 +20,21 @@ class ConcreteHandler(MessageHandler):
         pass
 
 
+class RecordingHandler(MessageHandler):
+    """Records the ctx passed to handle for assertion."""
+
+    def __init__(self, redis, guard_fn):
+        super().__init__(redis, guard_fn)
+        self.last_ctx: HandlerContext | None = None
+
+    @property
+    def expected_state(self) -> str:
+        return "testing"
+
+    def handle(self, ctx: HandlerContext) -> None:
+        self.last_ctx = ctx
+
+
 class FailingHandler(MessageHandler):
     @property
     def expected_state(self) -> str:
@@ -120,3 +135,30 @@ class TestProcessMessage:
         with pytest.raises(RuntimeError):
             h.process_message("DEV-1", "tid", "state:story:DEV-1", ch, 42)
         h.on_failure.assert_called_once()
+
+
+class TestHandlerContextConsistency:
+    """GAP-02: MessageHandler.process_message must pass redis and message to HandlerContext."""
+
+    def _redis(self, *, setnx: bool = True, budget: bool = True) -> MagicMock:
+        r = MagicMock()
+        r.set.return_value = setnx
+        r.get.return_value = None if budget else str(MAX_RETRIES)
+        r.hgetall.return_value = {"state": "testing"}
+        return r
+
+    def test_ctx_has_redis(self) -> None:
+        r = self._redis()
+        ch = MagicMock()
+        h = RecordingHandler(redis=r, guard_fn=lambda s: True)
+        h.process_message("DEV-1", "tid", "state:story:DEV-1", ch, 42)
+        assert h.last_ctx is not None
+        assert h.last_ctx.redis is r
+
+    def test_ctx_has_message_none(self) -> None:
+        r = self._redis()
+        ch = MagicMock()
+        h = RecordingHandler(redis=r, guard_fn=lambda s: True)
+        h.process_message("DEV-1", "tid", "state:story:DEV-1", ch, 42)
+        assert h.last_ctx is not None
+        assert h.last_ctx.message is None
