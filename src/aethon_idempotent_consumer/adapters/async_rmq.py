@@ -30,13 +30,18 @@ if TYPE_CHECKING:
 logger = logging.getLogger(__name__)
 
 # Optional OTel imports — gracefully degrade when not installed.
+# Module-level defaults so pyright doesn't report "possibly unbound".
+otel_context: Any = None
+otel_extract: Any = None
+_HAS_OTEL = False
+
 try:
-    from opentelemetry import context as otel_context
-    from opentelemetry.propagate import extract as otel_extract
+    from opentelemetry import context as otel_context  # type: ignore[no-redef]
+    from opentelemetry.propagate import extract as otel_extract  # type: ignore[no-redef]
 
     _HAS_OTEL = True
 except ImportError:
-    _HAS_OTEL = False
+    pass
 
 
 class AsyncMessageHandler(abc.ABC):
