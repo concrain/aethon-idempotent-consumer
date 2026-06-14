@@ -120,6 +120,8 @@ class StreamHandler(abc.ABC):
         if not passed:
             return False
 
+        assert snapshot is not None  # narrowing: passed=True guarantees snapshot
+
         # Handler
         ctx = HandlerContext(
             story_id=story_id,

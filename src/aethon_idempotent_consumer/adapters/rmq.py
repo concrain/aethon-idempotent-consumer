@@ -121,11 +121,15 @@ class MessageHandler(abc.ABC):
             channel.basic_ack(delivery_tag=delivery_tag)
             return
 
+        assert snapshot is not None  # narrowing: passed=True guarantees snapshot
+
         # Handler
         ctx = HandlerContext(
             story_id=story_id,
             trace_id=trace_id,
             snapshot=snapshot,
+            redis=self._redis,
+            message=None,
         )
         try:
             self.handle(ctx)

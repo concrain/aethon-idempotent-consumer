@@ -193,6 +193,8 @@ class AsyncMessageHandler(abc.ABC):
             await message.ack()  # duplicate or guard failed — skip
             return
 
+        assert snapshot is not None  # narrowing: passed=True guarantees snapshot
+
         ctx = HandlerContext(
             trace_id=trace_id,
             story_id=story_id,
