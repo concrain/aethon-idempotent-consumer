@@ -1,0 +1,221 @@
+# aethon-idempotent-consumer
+
+Consume-side idempotency guards for the aethon pipeline. Every message handler
+runs through a strict gate sequence (validate, dedup, guard, snapshot) before
+business logic executes. Retry budget enforcement and atomic cleanup prevent
+infinite requeue loops and ensure poisoned messages route to the dead-letter
+queue.
+
+## What breaks without this?
+
+Without this package, duplicate RabbitMQ or Redis Stream messages cause handlers
+to execute twice (double state transitions, double GitLab API calls). Missing
+retry budgets cause poison messages to requeue infinitely. Missing state guards
+allow handlers to act on stale or wrong-state data.
+
+## How do I use it?
+
+### RabbitMQ (sync — pika)
+
+```python
+from aethon_idempotent_consumer import MessageHandler, HandlerContext
+
+
+class MyHandler(MessageHandler):
+    @property
+    def expected_state(self) -> str:
+        return "in_progress"
+
+    def handle(self, ctx: HandlerContext) -> None:
+        # Business logic — only runs after all gates pass.
+        print(f"Processing {ctx.story_id}, state: {ctx.snapshot}")
+
+
+handler = MyHandler(
+    redis=redis_client,
+    guard_fn=lambda story_id: redis_client.hget(
+        f"state:story:{story_id}", "state"
+    ) == "in_progress",
+)
+
+# Inside pika callback:
+handler.process_message(
+    story_id="DEV-42",
+    trace_id="abc-123",
+    hash_key="state:story:DEV-42",
+    channel=channel,
+    delivery_tag=method.delivery_tag,
+)
+```
+
+### RabbitMQ (async — aio_pika)
+
+```python
+from aethon_idempotent_consumer import AsyncMessageHandler, HandlerContext
+
+
+class MyAsyncHandler(AsyncMessageHandler):
+    @property
+    def expected_state(self) -> str:
+        return "in_progress"
+
+    async def handle(self, ctx: HandlerContext) -> None:
+        # Async business logic — supports async with / await.
+        print(f"Processing {ctx.story_id}")
+
+
+handler = MyAsyncHandler(
+    redis=redis_client,
+    guard_fn=lambda story_id: redis_client.hget(
+        f"state:story:{story_id}", "state"
+    ) == "in_progress",
+)
+
+# Register as aio_pika consumer — __call__ is the Template Method:
+await queue.consume(handler)
+```
+
+### Redis Streams
+
+```python
+from aethon_idempotent_consumer import StreamHandler, HandlerContext
+
+
+class MyStreamHandler(StreamHandler):
+    @property
+    def expected_state(self) -> str:
+        return "in_progress"
+
+    def handle(self, ctx: HandlerContext) -> None:
+        print(f"Event: {ctx.message}")
+
+
+handler = MyStreamHandler(
+    redis=redis_client,
+    guard_fn=lambda story_id: redis_client.hget(
+        f"state:story:{story_id}", "state"
+    ) == "in_progress",
+)
+
+# Returns True/False; raises DLQRequired on budget exhaustion:
+result = handler.process_message(
+    story_id="DEV-42",
+    trace_id="abc-123",
+    hash_key="state:story:DEV-42",
+    event={"step": "lint", "sha": "abc123"},
+)
+```
+
+## How does it work?
+
+```mermaid
+flowchart TD
+    MSG[Incoming Message] --> BUDGET{Retry budget<br/>remaining?}
+    BUDGET -- No --> DLQ[Route to DLQ]
+    BUDGET -- Yes --> VALIDATE{Validate<br/>story_id, trace_id}
+    VALIDATE -- Invalid --> ERR[Raise TypeError/ValueError]
+    VALIDATE -- Valid --> DEDUP{SETNX dedup key<br/>7-day TTL}
+    DEDUP -- Exists --> SKIP[ACK / return False<br/>already processed]
+    DEDUP -- New --> GUARD{guard_fn<br/>state pre-condition}
+    GUARD -- Fail --> SKIP
+    GUARD -- Pass --> SNAP[HGETALL snapshot<br/>MappingProxyType]
+    SNAP --> HANDLE[handler.handle ctx]
+    HANDLE -- Success --> ACK[ACK / return True]
+    HANDLE -- Failure --> CLEANUP[Lua: DEL dedup + INCR retry]
+    CLEANUP -- count < MAX --> NACK_RQ[NACK requeue=True]
+    CLEANUP -- count >= MAX --> DLQ
+    CLEANUP -- Lua error --> DLQ
+```
+
+### Core gate function
+
+`idempotent_consumer()` in `core.py` enforces a strict four-step sequence:
+
+1. **VALIDATE** -- `isinstance` checks on `story_id` and `trace_id` (must be
+   non-empty strings).
+2. **DEDUP** -- Redis `SET NX` with a story-scoped key and 7-day TTL. If the
+   key already exists, the message was already processed.
+3. **GUARD** -- Injected `guard_fn(story_id)` callable checks state
+   pre-conditions (e.g., story must be `in_progress`).
+4. **SNAPSHOT** -- `HGETALL` on the Redis state hash, frozen as
+   `MappingProxyType` so handlers cannot mutate shared state.
+
+### Atomic cleanup
+
+On handler failure, `cleanup_and_increment()` runs a Lua script that atomically
+deletes the dedup key and increments a retry counter. This enables the message
+to be redelivered while tracking how many retries have occurred.
+
+### Transport adapters
+
+| Adapter | Class | Transport | ACK/NACK |
+|---------|-------|-----------|----------|
+| `rmq.py` | `MessageHandler` | pika (sync RabbitMQ) | `channel.basic_ack/nack` |
+| `async_rmq.py` | `AsyncMessageHandler` | aio_pika (async RabbitMQ) | `message.ack/nack` |
+| `stream.py` | `StreamHandler` | Redis Streams | Returns `True/False`, raises `DLQRequired` |
+
+All three adapters enforce the same gate sequence. The Template Method pattern
+in each ABC ensures no subclass can skip the idempotency guard.
+
+## API summary
+
+### Core (`core.py`)
+
+| Symbol | Type | Description |
+|--------|------|-------------|
+| `idempotent_consumer()` | function | Full gate: validate, dedup, guard, snapshot |
+| `check_retry_budget()` | function | Returns `True` if retry count < `MAX_RETRIES` |
+| `cleanup_and_increment()` | function | Atomic Lua: delete dedup key + increment retry counter |
+| `DLQRequired` | exception | Raised when a message must route to the dead-letter queue |
+| `MAX_RETRIES` | constant | Retry budget limit (3) |
+
+### Context (`context.py`)
+
+| Symbol | Type | Description |
+|--------|------|-------------|
+| `HandlerContext` | frozen dataclass | Immutable context: `story_id`, `trace_id`, `snapshot`, `redis`, `message` |
+
+### Adapters
+
+| Symbol | Type | Description |
+|--------|------|-------------|
+| `MessageHandler` | ABC | Sync RabbitMQ handler with `process_message()` |
+| `AsyncMessageHandler` | ABC | Async aio_pika handler with `__call__()` Template Method |
+| `StreamHandler` | ABC | Redis Streams handler with `process_message()` |
+
+## Error handling
+
+| Scenario | Behavior |
+|----------|----------|
+| Invalid `story_id` / `trace_id` | `TypeError` or `ValueError` raised immediately |
+| Duplicate message (dedup hit) | ACK silently (RabbitMQ) or return `False` (Streams) |
+| Guard rejection (wrong state) | ACK silently (RabbitMQ) or return `False` (Streams) |
+| Handler raises exception | Atomic cleanup + NACK with requeue (if retries remain) |
+| Retry budget exhausted | NACK without requeue (routes to DLQ) |
+| Lua cleanup failure | NACK without requeue (routes to DLQ) + `DLQRequired` raised |
+| Empty/sentinel `trace_id` (async) | NACK without requeue (prevents infinite requeue loop) |
+| Malformed JSON body (async) | ACK silently (unparseable messages are not retryable) |
+
+## Configuration
+
+| Constant | Value | Description |
+|----------|-------|-------------|
+| `MAX_RETRIES` | 3 | Maximum retry attempts before DLQ routing |
+| `_DEDUP_TTL` | 604800 (7 days) | TTL for dedup keys in seconds |
+
+## Dependencies
+
+- `redis >= 5.0` (Redis client with Lua eval support)
+- Python 3.13 (pinned via `pixi.toml`)
+
+### Optional
+
+- `opentelemetry-api` -- when installed, `AsyncMessageHandler` propagates
+  OTel trace context from RabbitMQ message headers. Gracefully degrades when
+  not present.
+
+## References
+
+- ADR-059: Idempotent consumer gate design
+- HANDOFF-02 / HANDOFF-02a: Implementation handoffs
+- Graphify report: `graphify-out/GRAPH_REPORT.md`
