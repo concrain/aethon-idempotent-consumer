@@ -13,6 +13,7 @@ See: HANDOFF-02, ADR-059.
 
 from __future__ import annotations
 
+from collections.abc import Callable
 from types import MappingProxyType
 from typing import Any
 
@@ -94,7 +95,7 @@ def idempotent_consumer(
     redis: Any,
     story_id: str,
     trace_id: str,
-    guard_fn: callable,
+    guard_fn: Callable[[str], bool],
     hash_key: str,
 ) -> tuple[bool, MappingProxyType | None]:
     """Execute the dedup -> guard -> snapshot gate.

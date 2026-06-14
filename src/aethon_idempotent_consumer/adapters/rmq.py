@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import abc
 import logging
+from collections.abc import Callable
 from typing import Any
 
 from aethon_idempotent_consumer.context import HandlerContext
@@ -35,7 +36,7 @@ class MessageHandler(abc.ABC):
     Constructor validates all injected dependencies.
     """
 
-    def __init__(self, redis: Any, guard_fn: callable) -> None:
+    def __init__(self, redis: Any, guard_fn: Callable[[str], bool]) -> None:
         """Initialize with injected dependencies.
 
         Args:
