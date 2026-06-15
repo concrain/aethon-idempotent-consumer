@@ -2693,9 +2693,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_stream_adapter.py",
       "source_location": "L14",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_stream_adapter_py",
-      "target": "tests_test_stream_adapter_concretestream",
-      "confidence_score": 1.0
+      "target": "tests_test_stream_adapter_concretestream"
     },
     {
       "relation": "contains",
@@ -2703,9 +2703,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_stream_adapter.py",
       "source_location": "L25",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_stream_adapter_py",
-      "target": "tests_test_stream_adapter_expected_state",
-      "confidence_score": 1.0
+      "target": "tests_test_stream_adapter_expected_state"
     },
     {
       "relation": "contains",
@@ -2713,9 +2713,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_stream_adapter.py",
       "source_location": "L23",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_stream_adapter_py",
-      "target": "tests_test_stream_adapter_failingstream",
-      "confidence_score": 1.0
+      "target": "tests_test_stream_adapter_failingstream"
     },
     {
       "relation": "contains",
@@ -2723,9 +2723,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_stream_adapter.py",
       "source_location": "L32",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_stream_adapter_py",
-      "target": "tests_test_stream_adapter_testconstructorvalidation",
-      "confidence_score": 1.0
+      "target": "tests_test_stream_adapter_testconstructorvalidation"
     },
     {
       "relation": "contains",
@@ -2733,9 +2733,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_stream_adapter.py",
       "source_location": "L46",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_stream_adapter_py",
-      "target": "tests_test_stream_adapter_testprocessmessage",
-      "confidence_score": 1.0
+      "target": "tests_test_stream_adapter_testprocessmessage"
     },
     {
       "relation": "contains",
@@ -2743,9 +2743,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_stream_adapter.py",
       "source_location": "L101",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_stream_adapter_py",
-      "target": "tests_test_stream_adapter_testeventkwarg",
-      "confidence_score": 1.0
+      "target": "tests_test_stream_adapter_testeventkwarg"
     },
     {
       "relation": "rationale_for",
@@ -2753,9 +2753,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_stream_adapter.py",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_stream_adapter_rationale_1",
-      "target": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_stream_adapter_py",
-      "confidence_score": 1.0
+      "target": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_stream_adapter_py"
     },
     {
       "relation": "inherits",
@@ -3480,9 +3480,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_core.py",
       "source_location": "L21",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_core_py",
-      "target": "tests_test_core_testvalidation",
-      "confidence_score": 1.0
+      "target": "tests_test_core_testvalidation"
     },
     {
       "relation": "contains",
@@ -3490,9 +3490,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_core.py",
       "source_location": "L39",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_core_py",
-      "target": "tests_test_core_testdedup",
-      "confidence_score": 1.0
+      "target": "tests_test_core_testdedup"
     },
     {
       "relation": "contains",
@@ -3500,9 +3500,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_core.py",
       "source_location": "L64",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_core_py",
-      "target": "tests_test_core_testguard",
-      "confidence_score": 1.0
+      "target": "tests_test_core_testguard"
     },
     {
       "relation": "contains",
@@ -3510,9 +3510,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_core.py",
       "source_location": "L106",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_core_py",
-      "target": "tests_test_core_testsnapshot",
-      "confidence_score": 1.0
+      "target": "tests_test_core_testsnapshot"
     },
     {
       "relation": "contains",
@@ -3520,9 +3520,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_core.py",
       "source_location": "L125",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_core_py",
-      "target": "tests_test_core_testretrybudget",
-      "confidence_score": 1.0
+      "target": "tests_test_core_testretrybudget"
     },
     {
       "relation": "contains",
@@ -3530,9 +3530,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_core.py",
       "source_location": "L147",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_core_py",
-      "target": "tests_test_core_testcleanup",
-      "confidence_score": 1.0
+      "target": "tests_test_core_testcleanup"
     },
     {
       "relation": "rationale_for",
@@ -3540,9 +3540,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_core.py",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_core_rationale_1",
-      "target": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_core_py",
-      "confidence_score": 1.0
+      "target": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_core_py"
     },
     {
       "relation": "method",
@@ -4152,9 +4152,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_rmq_adapter.py",
       "source_location": "L14",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_rmq_adapter_py",
-      "target": "tests_test_rmq_adapter_concretehandler",
-      "confidence_score": 1.0
+      "target": "tests_test_rmq_adapter_concretehandler"
     },
     {
       "relation": "contains",
@@ -4162,9 +4162,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_rmq_adapter.py",
       "source_location": "L40",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_rmq_adapter_py",
-      "target": "tests_test_rmq_adapter_expected_state",
-      "confidence_score": 1.0
+      "target": "tests_test_rmq_adapter_expected_state"
     },
     {
       "relation": "contains",
@@ -4172,9 +4172,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_rmq_adapter.py",
       "source_location": "L23",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_rmq_adapter_py",
-      "target": "tests_test_rmq_adapter_recordinghandler",
-      "confidence_score": 1.0
+      "target": "tests_test_rmq_adapter_recordinghandler"
     },
     {
       "relation": "contains",
@@ -4182,9 +4182,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_rmq_adapter.py",
       "source_location": "L38",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_rmq_adapter_py",
-      "target": "tests_test_rmq_adapter_failinghandler",
-      "confidence_score": 1.0
+      "target": "tests_test_rmq_adapter_failinghandler"
     },
     {
       "relation": "contains",
@@ -4192,9 +4192,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_rmq_adapter.py",
       "source_location": "L47",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_rmq_adapter_py",
-      "target": "tests_test_rmq_adapter_testconstructorvalidation",
-      "confidence_score": 1.0
+      "target": "tests_test_rmq_adapter_testconstructorvalidation"
     },
     {
       "relation": "contains",
@@ -4202,9 +4202,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_rmq_adapter.py",
       "source_location": "L73",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_rmq_adapter_py",
-      "target": "tests_test_rmq_adapter_testprocessmessage",
-      "confidence_score": 1.0
+      "target": "tests_test_rmq_adapter_testprocessmessage"
     },
     {
       "relation": "contains",
@@ -4212,9 +4212,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_rmq_adapter.py",
       "source_location": "L140",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_rmq_adapter_py",
-      "target": "tests_test_rmq_adapter_testhandlercontextconsistency",
-      "confidence_score": 1.0
+      "target": "tests_test_rmq_adapter_testhandlercontextconsistency"
     },
     {
       "relation": "rationale_for",
@@ -4222,9 +4222,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_rmq_adapter.py",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_rmq_adapter_rationale_1",
-      "target": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_rmq_adapter_py",
-      "confidence_score": 1.0
+      "target": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_rmq_adapter_py"
     },
     {
       "relation": "inherits",
@@ -5000,9 +5000,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_context.py",
       "source_location": "L13",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_context_py",
-      "target": "tests_test_context_testhandlercontext",
-      "confidence_score": 1.0
+      "target": "tests_test_context_testhandlercontext"
     },
     {
       "relation": "contains",
@@ -5010,9 +5010,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_context.py",
       "source_location": "L40",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_context_py",
-      "target": "tests_test_context_testhandlercontextv020",
-      "confidence_score": 1.0
+      "target": "tests_test_context_testhandlercontextv020"
     },
     {
       "relation": "rationale_for",
@@ -5020,9 +5020,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_context.py",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_context_rationale_1",
-      "target": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_context_py",
-      "confidence_score": 1.0
+      "target": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_context_py"
     },
     {
       "relation": "method",
@@ -5258,9 +5258,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_async_rmq_adapter.py",
       "source_location": "L17",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_concreteasync",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_concreteasync"
     },
     {
       "relation": "contains",
@@ -5268,9 +5268,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_async_rmq_adapter.py",
       "source_location": "L43",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_expected_state",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_expected_state"
     },
     {
       "relation": "contains",
@@ -5278,9 +5278,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_async_rmq_adapter.py",
       "source_location": "L26",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_failingasync",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_failingasync"
     },
     {
       "relation": "contains",
@@ -5288,9 +5288,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_async_rmq_adapter.py",
       "source_location": "L35",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_recordingasync",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_recordingasync"
     },
     {
       "relation": "contains",
@@ -5298,9 +5298,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_async_rmq_adapter.py",
       "source_location": "L53",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_make_message",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_make_message"
     },
     {
       "relation": "contains",
@@ -5308,9 +5308,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_async_rmq_adapter.py",
       "source_location": "L67",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_redis"
     },
     {
       "relation": "contains",
@@ -5318,9 +5318,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_async_rmq_adapter.py",
       "source_location": "L75",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_body",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_body"
     },
     {
       "relation": "contains",
@@ -5328,9 +5328,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_async_rmq_adapter.py",
       "source_location": "L99",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_testconstructorvalidation",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_testconstructorvalidation"
     },
     {
       "relation": "contains",
@@ -5338,9 +5338,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_async_rmq_adapter.py",
       "source_location": "L128",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_testcallgate",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_testcallgate"
     },
     {
       "relation": "contains",
@@ -5348,9 +5348,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_async_rmq_adapter.py",
       "source_location": "L130",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_test_success_acks",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_test_success_acks"
     },
     {
       "relation": "contains",
@@ -5358,9 +5358,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_async_rmq_adapter.py",
       "source_location": "L139",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_test_malformed_json_acks",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_test_malformed_json_acks"
     },
     {
       "relation": "contains",
@@ -5368,9 +5368,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_async_rmq_adapter.py",
       "source_location": "L151",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_test_empty_trace_id_nacks_no_requeue",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_test_empty_trace_id_nacks_no_requeue"
     },
     {
       "relation": "contains",
@@ -5378,9 +5378,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_async_rmq_adapter.py",
       "source_location": "L159",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_test_no_trace_id_sentinel_nacks",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_test_no_trace_id_sentinel_nacks"
     },
     {
       "relation": "contains",
@@ -5388,9 +5388,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_async_rmq_adapter.py",
       "source_location": "L167",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_test_budget_exhausted_nacks_no_requeue",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_test_budget_exhausted_nacks_no_requeue"
     },
     {
       "relation": "contains",
@@ -5398,9 +5398,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_async_rmq_adapter.py",
       "source_location": "L175",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_test_dedup_rejection_acks",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_test_dedup_rejection_acks"
     },
     {
       "relation": "contains",
@@ -5408,9 +5408,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_async_rmq_adapter.py",
       "source_location": "L183",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_test_guard_rejection_acks",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_test_guard_rejection_acks"
     },
     {
       "relation": "contains",
@@ -5418,9 +5418,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_async_rmq_adapter.py",
       "source_location": "L194",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_teststoryidextraction",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_teststoryidextraction"
     },
     {
       "relation": "contains",
@@ -5428,9 +5428,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_async_rmq_adapter.py",
       "source_location": "L196",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_test_top_level_story_id",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_test_top_level_story_id"
     },
     {
       "relation": "contains",
@@ -5438,9 +5438,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_async_rmq_adapter.py",
       "source_location": "L205",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_test_nested_story_id_fallback",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_test_nested_story_id_fallback"
     },
     {
       "relation": "contains",
@@ -5448,9 +5448,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_async_rmq_adapter.py",
       "source_location": "L217",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_testhandlercontext",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_testhandlercontext"
     },
     {
       "relation": "contains",
@@ -5458,9 +5458,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_async_rmq_adapter.py",
       "source_location": "L219",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_test_ctx_has_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_test_ctx_has_redis"
     },
     {
       "relation": "contains",
@@ -5468,9 +5468,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_async_rmq_adapter.py",
       "source_location": "L228",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_test_ctx_has_message_body",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_test_ctx_has_message_body"
     },
     {
       "relation": "contains",
@@ -5478,9 +5478,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_async_rmq_adapter.py",
       "source_location": "L239",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_test_ctx_has_snapshot",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_test_ctx_has_snapshot"
     },
     {
       "relation": "contains",
@@ -5488,9 +5488,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_async_rmq_adapter.py",
       "source_location": "L253",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_testfailurehandling",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_testfailurehandling"
     },
     {
       "relation": "contains",
@@ -5498,9 +5498,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_async_rmq_adapter.py",
       "source_location": "L255",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_test_handler_failure_nacks_with_requeue",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_test_handler_failure_nacks_with_requeue"
     },
     {
       "relation": "contains",
@@ -5508,9 +5508,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_async_rmq_adapter.py",
       "source_location": "L265",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_test_handler_failure_at_max_nacks_no_requeue",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_test_handler_failure_at_max_nacks_no_requeue"
     },
     {
       "relation": "contains",
@@ -5518,9 +5518,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_async_rmq_adapter.py",
       "source_location": "L275",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_test_cleanup_failure_nacks_no_requeue",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_test_cleanup_failure_nacks_no_requeue"
     },
     {
       "relation": "contains",
@@ -5528,9 +5528,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_async_rmq_adapter.py",
       "source_location": "L285",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_test_on_failure_called",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_test_on_failure_called"
     },
     {
       "relation": "contains",
@@ -5538,9 +5538,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_async_rmq_adapter.py",
       "source_location": "L302",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_testotelpropagation",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_testotelpropagation"
     },
     {
       "relation": "contains",
@@ -5548,9 +5548,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_async_rmq_adapter.py",
       "source_location": "L304",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_test_otel_attach_called_when_headers_present",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_test_otel_attach_called_when_headers_present"
     },
     {
       "relation": "contains",
@@ -5558,9 +5558,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_async_rmq_adapter.py",
       "source_location": "L331",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_test_otel_skipped_when_not_installed",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_test_otel_skipped_when_not_installed"
     },
     {
       "relation": "rationale_for",
@@ -5568,9 +5568,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_async_rmq_adapter.py",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_rationale_1",
-      "target": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_async_rmq_adapter_py",
-      "confidence_score": 1.0
+      "target": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_async_rmq_adapter_py"
     },
     {
       "relation": "inherits",
@@ -7011,9 +7011,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_integration.py",
       "source_location": "L17",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_integration_py",
-      "target": "tests_test_integration_trackinghandler",
-      "confidence_score": 1.0
+      "target": "tests_test_integration_trackinghandler"
     },
     {
       "relation": "contains",
@@ -7021,9 +7021,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_integration.py",
       "source_location": "L41",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_integration_py",
-      "target": "tests_test_integration_expected_state",
-      "confidence_score": 1.0
+      "target": "tests_test_integration_expected_state"
     },
     {
       "relation": "contains",
@@ -7031,9 +7031,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_integration.py",
       "source_location": "L32",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_integration_py",
-      "target": "tests_test_integration_failoncehandler",
-      "confidence_score": 1.0
+      "target": "tests_test_integration_failoncehandler"
     },
     {
       "relation": "contains",
@@ -7041,9 +7041,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_integration.py",
       "source_location": "L51",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_integration_py",
-      "target": "tests_test_integration_fake_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_integration_fake_redis"
     },
     {
       "relation": "contains",
@@ -7051,9 +7051,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_integration.py",
       "source_location": "L55",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_integration_py",
-      "target": "tests_test_integration_channel",
-      "confidence_score": 1.0
+      "target": "tests_test_integration_channel"
     },
     {
       "relation": "contains",
@@ -7061,9 +7061,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_integration.py",
       "source_location": "L61",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_integration_py",
-      "target": "tests_test_integration_testroundtrip",
-      "confidence_score": 1.0
+      "target": "tests_test_integration_testroundtrip"
     },
     {
       "relation": "rationale_for",
@@ -7071,9 +7071,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_integration.py",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_integration_rationale_1",
-      "target": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_integration_py",
-      "confidence_score": 1.0
+      "target": "users_concrain_aethon_infra_api_idempotent_consumer_tests_test_integration_py"
     },
     {
       "relation": "method",
@@ -7496,9 +7496,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/src/aethon_idempotent_consumer/__init__.py",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "aethon_idempotent_consumer_init_rationale_1",
-      "target": "users_concrain_aethon_infra_api_idempotent_consumer_src_aethon_idempotent_consumer_init_py",
-      "confidence_score": 1.0
+      "target": "users_concrain_aethon_infra_api_idempotent_consumer_src_aethon_idempotent_consumer_init_py"
     },
     {
       "relation": "rationale_for",
@@ -7516,9 +7516,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/src/aethon_idempotent_consumer/core.py",
       "source_location": "L35",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_src_aethon_idempotent_consumer_core_py",
-      "target": "aethon_idempotent_consumer_core_dlqrequired",
-      "confidence_score": 1.0
+      "target": "aethon_idempotent_consumer_core_dlqrequired"
     },
     {
       "relation": "contains",
@@ -7526,9 +7526,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/src/aethon_idempotent_consumer/core.py",
       "source_location": "L43",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_src_aethon_idempotent_consumer_core_py",
-      "target": "aethon_idempotent_consumer_core_dedup_key",
-      "confidence_score": 1.0
+      "target": "aethon_idempotent_consumer_core_dedup_key"
     },
     {
       "relation": "contains",
@@ -7536,9 +7536,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/src/aethon_idempotent_consumer/core.py",
       "source_location": "L48",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_src_aethon_idempotent_consumer_core_py",
-      "target": "aethon_idempotent_consumer_core_retry_key",
-      "confidence_score": 1.0
+      "target": "aethon_idempotent_consumer_core_retry_key"
     },
     {
       "relation": "contains",
@@ -7546,9 +7546,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/src/aethon_idempotent_consumer/core.py",
       "source_location": "L53",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_src_aethon_idempotent_consumer_core_py",
-      "target": "aethon_idempotent_consumer_core_check_retry_budget",
-      "confidence_score": 1.0
+      "target": "aethon_idempotent_consumer_core_check_retry_budget"
     },
     {
       "relation": "contains",
@@ -7556,9 +7556,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/src/aethon_idempotent_consumer/core.py",
       "source_location": "L75",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_src_aethon_idempotent_consumer_core_py",
-      "target": "aethon_idempotent_consumer_core_cleanup_and_increment",
-      "confidence_score": 1.0
+      "target": "aethon_idempotent_consumer_core_cleanup_and_increment"
     },
     {
       "relation": "contains",
@@ -7566,9 +7566,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/src/aethon_idempotent_consumer/core.py",
       "source_location": "L94",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_src_aethon_idempotent_consumer_core_py",
-      "target": "aethon_idempotent_consumer_core_idempotent_consumer",
-      "confidence_score": 1.0
+      "target": "aethon_idempotent_consumer_core_idempotent_consumer"
     },
     {
       "relation": "rationale_for",
@@ -7576,9 +7576,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/src/aethon_idempotent_consumer/core.py",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "aethon_idempotent_consumer_core_rationale_1",
-      "target": "users_concrain_aethon_infra_api_idempotent_consumer_src_aethon_idempotent_consumer_core_py",
-      "confidence_score": 1.0
+      "target": "users_concrain_aethon_infra_api_idempotent_consumer_src_aethon_idempotent_consumer_core_py"
     },
     {
       "relation": "inherits",
@@ -7971,9 +7971,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/src/aethon_idempotent_consumer/context.py",
       "source_location": "L18",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_src_aethon_idempotent_consumer_context_py",
-      "target": "aethon_idempotent_consumer_context_handlercontext",
-      "confidence_score": 1.0
+      "target": "aethon_idempotent_consumer_context_handlercontext"
     },
     {
       "relation": "rationale_for",
@@ -7981,9 +7981,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/src/aethon_idempotent_consumer/context.py",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "aethon_idempotent_consumer_context_rationale_1",
-      "target": "users_concrain_aethon_infra_api_idempotent_consumer_src_aethon_idempotent_consumer_context_py",
-      "confidence_score": 1.0
+      "target": "users_concrain_aethon_infra_api_idempotent_consumer_src_aethon_idempotent_consumer_context_py"
     },
     {
       "relation": "rationale_for",
@@ -8094,9 +8094,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/src/aethon_idempotent_consumer/adapters/rmq.py",
       "source_location": "L29",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_src_aethon_idempotent_consumer_adapters_rmq_py",
-      "target": "adapters_rmq_messagehandler",
-      "confidence_score": 1.0
+      "target": "adapters_rmq_messagehandler"
     },
     {
       "relation": "contains",
@@ -8104,9 +8104,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/src/aethon_idempotent_consumer/adapters/rmq.py",
       "source_location": "L66",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_src_aethon_idempotent_consumer_adapters_rmq_py",
-      "target": "adapters_rmq_expected_state",
-      "confidence_score": 1.0
+      "target": "adapters_rmq_expected_state"
     },
     {
       "relation": "contains",
@@ -8114,9 +8114,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/src/aethon_idempotent_consumer/adapters/rmq.py",
       "source_location": "L70",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_src_aethon_idempotent_consumer_adapters_rmq_py",
-      "target": "adapters_rmq_handle",
-      "confidence_score": 1.0
+      "target": "adapters_rmq_handle"
     },
     {
       "relation": "rationale_for",
@@ -8124,9 +8124,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/src/aethon_idempotent_consumer/adapters/rmq.py",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "adapters_rmq_rationale_1",
-      "target": "users_concrain_aethon_infra_api_idempotent_consumer_src_aethon_idempotent_consumer_adapters_rmq_py",
-      "confidence_score": 1.0
+      "target": "users_concrain_aethon_infra_api_idempotent_consumer_src_aethon_idempotent_consumer_adapters_rmq_py"
     },
     {
       "relation": "method",
@@ -8306,9 +8306,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/src/aethon_idempotent_consumer/adapters/async_rmq.py",
       "source_location": "L47",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_src_aethon_idempotent_consumer_adapters_async_rmq_py",
-      "target": "adapters_async_rmq_asyncmessagehandler",
-      "confidence_score": 1.0
+      "target": "adapters_async_rmq_asyncmessagehandler"
     },
     {
       "relation": "contains",
@@ -8316,9 +8316,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/src/aethon_idempotent_consumer/adapters/async_rmq.py",
       "source_location": "L95",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_src_aethon_idempotent_consumer_adapters_async_rmq_py",
-      "target": "adapters_async_rmq_expected_state",
-      "confidence_score": 1.0
+      "target": "adapters_async_rmq_expected_state"
     },
     {
       "relation": "contains",
@@ -8326,9 +8326,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/src/aethon_idempotent_consumer/adapters/async_rmq.py",
       "source_location": "L99",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_src_aethon_idempotent_consumer_adapters_async_rmq_py",
-      "target": "adapters_async_rmq_handle",
-      "confidence_score": 1.0
+      "target": "adapters_async_rmq_handle"
     },
     {
       "relation": "rationale_for",
@@ -8336,9 +8336,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/src/aethon_idempotent_consumer/adapters/async_rmq.py",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "adapters_async_rmq_rationale_1",
-      "target": "users_concrain_aethon_infra_api_idempotent_consumer_src_aethon_idempotent_consumer_adapters_async_rmq_py",
-      "confidence_score": 1.0
+      "target": "users_concrain_aethon_infra_api_idempotent_consumer_src_aethon_idempotent_consumer_adapters_async_rmq_py"
     },
     {
       "relation": "method",
@@ -8509,9 +8509,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/src/aethon_idempotent_consumer/adapters/__init__.py",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "adapters_init_rationale_1",
-      "target": "users_concrain_aethon_infra_api_idempotent_consumer_src_aethon_idempotent_consumer_adapters_init_py",
-      "confidence_score": 1.0
+      "target": "users_concrain_aethon_infra_api_idempotent_consumer_src_aethon_idempotent_consumer_adapters_init_py"
     },
     {
       "relation": "rationale_for",
@@ -8529,9 +8529,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/src/aethon_idempotent_consumer/adapters/stream.py",
       "source_location": "L29",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_src_aethon_idempotent_consumer_adapters_stream_py",
-      "target": "adapters_stream_streamhandler",
-      "confidence_score": 1.0
+      "target": "adapters_stream_streamhandler"
     },
     {
       "relation": "contains",
@@ -8539,9 +8539,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/src/aethon_idempotent_consumer/adapters/stream.py",
       "source_location": "L66",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_src_aethon_idempotent_consumer_adapters_stream_py",
-      "target": "adapters_stream_expected_state",
-      "confidence_score": 1.0
+      "target": "adapters_stream_expected_state"
     },
     {
       "relation": "contains",
@@ -8549,9 +8549,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/src/aethon_idempotent_consumer/adapters/stream.py",
       "source_location": "L70",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_src_aethon_idempotent_consumer_adapters_stream_py",
-      "target": "adapters_stream_handle",
-      "confidence_score": 1.0
+      "target": "adapters_stream_handle"
     },
     {
       "relation": "rationale_for",
@@ -8559,9 +8559,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/src/aethon_idempotent_consumer/adapters/stream.py",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "adapters_stream_rationale_1",
-      "target": "users_concrain_aethon_infra_api_idempotent_consumer_src_aethon_idempotent_consumer_adapters_stream_py",
-      "confidence_score": 1.0
+      "target": "users_concrain_aethon_infra_api_idempotent_consumer_src_aethon_idempotent_consumer_adapters_stream_py"
     },
     {
       "relation": "method",
@@ -8741,9 +8741,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/CHANGELOG.md",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_changelog_md",
-      "target": "idempotent_consumer_changelog_changelog",
-      "confidence_score": 1.0
+      "target": "idempotent_consumer_changelog_changelog"
     },
     {
       "relation": "contains",
@@ -8811,9 +8811,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-consumer/README.md",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_idempotent_consumer_readme_md",
-      "target": "idempotent_consumer_readme_aethon_idempotent_consumer",
-      "confidence_score": 1.0
+      "target": "idempotent_consumer_readme_aethon_idempotent_consumer"
     },
     {
       "relation": "contains",
