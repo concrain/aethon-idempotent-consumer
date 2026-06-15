@@ -2608,9 +2608,9 @@
       "source_file": "tests/test_stream_adapter.py",
       "source_location": "L101",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_stream_adapter_py",
-      "target": "tests_test_stream_adapter_testeventkwarg",
-      "confidence_score": 1.0
+      "target": "tests_test_stream_adapter_testeventkwarg"
     },
     {
       "relation": "rationale_for",
@@ -3086,9 +3086,9 @@
       "source_file": "tests/test_stream_adapter.py",
       "source_location": "L55",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_stream_adapter_testprocessmessage_test_success_returns_true",
-      "target": "tests_test_stream_adapter_testeventkwarg_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_stream_adapter_testeventkwarg_redis"
     },
     {
       "relation": "calls",
@@ -3097,9 +3097,9 @@
       "source_file": "tests/test_stream_adapter.py",
       "source_location": "L60",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_stream_adapter_testprocessmessage_test_dedup_returns_false",
-      "target": "tests_test_stream_adapter_testeventkwarg_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_stream_adapter_testeventkwarg_redis"
     },
     {
       "relation": "calls",
@@ -3108,9 +3108,9 @@
       "source_file": "tests/test_stream_adapter.py",
       "source_location": "L65",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_stream_adapter_testprocessmessage_test_budget_exhausted_raises_dlq",
-      "target": "tests_test_stream_adapter_testeventkwarg_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_stream_adapter_testeventkwarg_redis"
     },
     {
       "relation": "calls",
@@ -3119,9 +3119,9 @@
       "source_file": "tests/test_stream_adapter.py",
       "source_location": "L71",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_stream_adapter_testprocessmessage_test_handler_failure_under_max_raises_original",
-      "target": "tests_test_stream_adapter_testeventkwarg_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_stream_adapter_testeventkwarg_redis"
     },
     {
       "relation": "calls",
@@ -3130,9 +3130,9 @@
       "source_file": "tests/test_stream_adapter.py",
       "source_location": "L78",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_stream_adapter_testprocessmessage_test_handler_failure_at_max_raises_dlq",
-      "target": "tests_test_stream_adapter_testeventkwarg_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_stream_adapter_testeventkwarg_redis"
     },
     {
       "relation": "calls",
@@ -3141,9 +3141,9 @@
       "source_file": "tests/test_stream_adapter.py",
       "source_location": "L85",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_stream_adapter_testprocessmessage_test_cleanup_failure_raises_dlq",
-      "target": "tests_test_stream_adapter_testeventkwarg_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_stream_adapter_testeventkwarg_redis"
     },
     {
       "relation": "calls",
@@ -3152,9 +3152,9 @@
       "source_file": "tests/test_stream_adapter.py",
       "source_location": "L92",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_stream_adapter_testprocessmessage_test_on_failure_called",
-      "target": "tests_test_stream_adapter_testeventkwarg_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_stream_adapter_testeventkwarg_redis"
     },
     {
       "relation": "method",
@@ -3162,9 +3162,9 @@
       "source_file": "tests/test_stream_adapter.py",
       "source_location": "L104",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_stream_adapter_testeventkwarg",
-      "target": "tests_test_stream_adapter_testeventkwarg_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_stream_adapter_testeventkwarg_redis"
     },
     {
       "relation": "method",
@@ -3172,9 +3172,9 @@
       "source_file": "tests/test_stream_adapter.py",
       "source_location": "L111",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_stream_adapter_testeventkwarg",
-      "target": "tests_test_stream_adapter_testeventkwarg_test_event_none_by_default",
-      "confidence_score": 1.0
+      "target": "tests_test_stream_adapter_testeventkwarg_test_event_none_by_default"
     },
     {
       "relation": "method",
@@ -3182,9 +3182,9 @@
       "source_file": "tests/test_stream_adapter.py",
       "source_location": "L129",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_stream_adapter_testeventkwarg",
-      "target": "tests_test_stream_adapter_testeventkwarg_test_event_passed_as_ctx_message",
-      "confidence_score": 1.0
+      "target": "tests_test_stream_adapter_testeventkwarg_test_event_passed_as_ctx_message"
     },
     {
       "relation": "method",
@@ -3192,9 +3192,9 @@
       "source_file": "tests/test_stream_adapter.py",
       "source_location": "L149",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_stream_adapter_testeventkwarg",
-      "target": "tests_test_stream_adapter_testeventkwarg_test_ctx_has_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_stream_adapter_testeventkwarg_test_ctx_has_redis"
     },
     {
       "relation": "rationale_for",
@@ -3202,9 +3202,9 @@
       "source_file": "tests/test_stream_adapter.py",
       "source_location": "L102",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_stream_adapter_rationale_102",
-      "target": "tests_test_stream_adapter_testeventkwarg",
-      "confidence_score": 1.0
+      "target": "tests_test_stream_adapter_testeventkwarg"
     },
     {
       "relation": "uses",
@@ -3212,9 +3212,9 @@
       "source_file": "tests/test_stream_adapter.py",
       "source_location": "L9",
       "weight": 0.8,
+      "confidence_score": 0.5,
       "source": "tests_test_stream_adapter_testeventkwarg",
-      "target": "adapters_stream_streamhandler",
-      "confidence_score": 0.5
+      "target": "adapters_stream_streamhandler"
     },
     {
       "relation": "uses",
@@ -3222,9 +3222,9 @@
       "source_file": "tests/test_stream_adapter.py",
       "source_location": "L10",
       "weight": 0.8,
+      "confidence_score": 0.5,
       "source": "tests_test_stream_adapter_testeventkwarg",
-      "target": "aethon_idempotent_consumer_context_handlercontext",
-      "confidence_score": 0.5
+      "target": "aethon_idempotent_consumer_context_handlercontext"
     },
     {
       "relation": "uses",
@@ -3232,9 +3232,9 @@
       "source_file": "tests/test_stream_adapter.py",
       "source_location": "L11",
       "weight": 0.8,
+      "confidence_score": 0.5,
       "source": "tests_test_stream_adapter_testeventkwarg",
-      "target": "aethon_idempotent_consumer_core_dlqrequired",
-      "confidence_score": 0.5
+      "target": "aethon_idempotent_consumer_core_dlqrequired"
     },
     {
       "relation": "calls",
@@ -3243,9 +3243,9 @@
       "source_file": "tests/test_stream_adapter.py",
       "source_location": "L112",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_stream_adapter_testeventkwarg_test_event_none_by_default",
-      "target": "tests_test_stream_adapter_testeventkwarg_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_stream_adapter_testeventkwarg_redis"
     },
     {
       "relation": "calls",
@@ -3254,9 +3254,9 @@
       "source_file": "tests/test_stream_adapter.py",
       "source_location": "L130",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_stream_adapter_testeventkwarg_test_event_passed_as_ctx_message",
-      "target": "tests_test_stream_adapter_testeventkwarg_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_stream_adapter_testeventkwarg_redis"
     },
     {
       "relation": "calls",
@@ -3265,9 +3265,9 @@
       "source_file": "tests/test_stream_adapter.py",
       "source_location": "L150",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_stream_adapter_testeventkwarg_test_ctx_has_redis",
-      "target": "tests_test_stream_adapter_testeventkwarg_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_stream_adapter_testeventkwarg_redis"
     },
     {
       "relation": "contains",
@@ -3897,9 +3897,9 @@
       "source_file": "tests/test_rmq_adapter.py",
       "source_location": "L23",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_rmq_adapter_py",
-      "target": "tests_test_rmq_adapter_recordinghandler",
-      "confidence_score": 1.0
+      "target": "tests_test_rmq_adapter_recordinghandler"
     },
     {
       "relation": "contains",
@@ -3937,9 +3937,9 @@
       "source_file": "tests/test_rmq_adapter.py",
       "source_location": "L140",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_rmq_adapter_py",
-      "target": "tests_test_rmq_adapter_testhandlercontextconsistency",
-      "confidence_score": 1.0
+      "target": "tests_test_rmq_adapter_testhandlercontextconsistency"
     },
     {
       "relation": "rationale_for",
@@ -4063,9 +4063,9 @@
       "source_file": "tests/test_rmq_adapter.py",
       "source_location": "L23",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_rmq_adapter_recordinghandler",
-      "target": "messagehandler",
-      "confidence_score": 1.0
+      "target": "messagehandler"
     },
     {
       "relation": "inherits",
@@ -4103,9 +4103,9 @@
       "source_file": "tests/test_rmq_adapter.py",
       "source_location": "L26",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_rmq_adapter_recordinghandler",
-      "target": "tests_test_rmq_adapter_recordinghandler_init",
-      "confidence_score": 1.0
+      "target": "tests_test_rmq_adapter_recordinghandler_init"
     },
     {
       "relation": "method",
@@ -4113,9 +4113,9 @@
       "source_file": "tests/test_rmq_adapter.py",
       "source_location": "L34",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_rmq_adapter_recordinghandler",
-      "target": "tests_test_rmq_adapter_recordinghandler_handle",
-      "confidence_score": 1.0
+      "target": "tests_test_rmq_adapter_recordinghandler_handle"
     },
     {
       "relation": "calls",
@@ -4124,9 +4124,9 @@
       "source_file": "tests/test_rmq_adapter.py",
       "source_location": "L153",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_rmq_adapter_testhandlercontextconsistency_test_ctx_has_redis",
-      "target": "tests_test_rmq_adapter_recordinghandler",
-      "confidence_score": 1.0
+      "target": "tests_test_rmq_adapter_recordinghandler"
     },
     {
       "relation": "calls",
@@ -4135,9 +4135,9 @@
       "source_file": "tests/test_rmq_adapter.py",
       "source_location": "L161",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_rmq_adapter_testhandlercontextconsistency_test_ctx_has_message_none",
-      "target": "tests_test_rmq_adapter_recordinghandler",
-      "confidence_score": 1.0
+      "target": "tests_test_rmq_adapter_recordinghandler"
     },
     {
       "relation": "rationale_for",
@@ -4145,9 +4145,9 @@
       "source_file": "tests/test_rmq_adapter.py",
       "source_location": "L24",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_rmq_adapter_rationale_24",
-      "target": "tests_test_rmq_adapter_recordinghandler",
-      "confidence_score": 1.0
+      "target": "tests_test_rmq_adapter_recordinghandler"
     },
     {
       "relation": "uses",
@@ -4155,9 +4155,9 @@
       "source_file": "tests/test_rmq_adapter.py",
       "source_location": "L9",
       "weight": 0.8,
+      "confidence_score": 0.5,
       "source": "tests_test_rmq_adapter_recordinghandler",
-      "target": "adapters_rmq_messagehandler",
-      "confidence_score": 0.5
+      "target": "adapters_rmq_messagehandler"
     },
     {
       "relation": "uses",
@@ -4165,9 +4165,9 @@
       "source_file": "tests/test_rmq_adapter.py",
       "source_location": "L10",
       "weight": 0.8,
+      "confidence_score": 0.5,
       "source": "tests_test_rmq_adapter_recordinghandler",
-      "target": "aethon_idempotent_consumer_context_handlercontext",
-      "confidence_score": 0.5
+      "target": "aethon_idempotent_consumer_context_handlercontext"
     },
     {
       "relation": "method",
@@ -4487,9 +4487,9 @@
       "source_file": "tests/test_rmq_adapter.py",
       "source_location": "L82",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_rmq_adapter_testprocessmessage_test_success_acks",
-      "target": "tests_test_rmq_adapter_testhandlercontextconsistency_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_rmq_adapter_testhandlercontextconsistency_redis"
     },
     {
       "relation": "calls",
@@ -4498,9 +4498,9 @@
       "source_file": "tests/test_rmq_adapter.py",
       "source_location": "L89",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_rmq_adapter_testprocessmessage_test_dedup_rejection_acks",
-      "target": "tests_test_rmq_adapter_testhandlercontextconsistency_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_rmq_adapter_testhandlercontextconsistency_redis"
     },
     {
       "relation": "calls",
@@ -4509,9 +4509,9 @@
       "source_file": "tests/test_rmq_adapter.py",
       "source_location": "L96",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_rmq_adapter_testprocessmessage_test_budget_exhausted_nacks_no_requeue",
-      "target": "tests_test_rmq_adapter_testhandlercontextconsistency_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_rmq_adapter_testhandlercontextconsistency_redis"
     },
     {
       "relation": "calls",
@@ -4520,9 +4520,9 @@
       "source_file": "tests/test_rmq_adapter.py",
       "source_location": "L103",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_rmq_adapter_testprocessmessage_test_handler_failure_cleans_and_requeues",
-      "target": "tests_test_rmq_adapter_testhandlercontextconsistency_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_rmq_adapter_testhandlercontextconsistency_redis"
     },
     {
       "relation": "calls",
@@ -4531,9 +4531,9 @@
       "source_file": "tests/test_rmq_adapter.py",
       "source_location": "L112",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_rmq_adapter_testprocessmessage_test_handler_failure_at_max_retries_nacks_no_requeue",
-      "target": "tests_test_rmq_adapter_testhandlercontextconsistency_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_rmq_adapter_testhandlercontextconsistency_redis"
     },
     {
       "relation": "calls",
@@ -4542,9 +4542,9 @@
       "source_file": "tests/test_rmq_adapter.py",
       "source_location": "L121",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_rmq_adapter_testprocessmessage_test_cleanup_failure_nacks_no_requeue",
-      "target": "tests_test_rmq_adapter_testhandlercontextconsistency_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_rmq_adapter_testhandlercontextconsistency_redis"
     },
     {
       "relation": "calls",
@@ -4553,9 +4553,9 @@
       "source_file": "tests/test_rmq_adapter.py",
       "source_location": "L130",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_rmq_adapter_testprocessmessage_test_on_failure_called_on_error",
-      "target": "tests_test_rmq_adapter_testhandlercontextconsistency_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_rmq_adapter_testhandlercontextconsistency_redis"
     },
     {
       "relation": "method",
@@ -4563,9 +4563,9 @@
       "source_file": "tests/test_rmq_adapter.py",
       "source_location": "L143",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_rmq_adapter_testhandlercontextconsistency",
-      "target": "tests_test_rmq_adapter_testhandlercontextconsistency_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_rmq_adapter_testhandlercontextconsistency_redis"
     },
     {
       "relation": "method",
@@ -4573,9 +4573,9 @@
       "source_file": "tests/test_rmq_adapter.py",
       "source_location": "L150",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_rmq_adapter_testhandlercontextconsistency",
-      "target": "tests_test_rmq_adapter_testhandlercontextconsistency_test_ctx_has_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_rmq_adapter_testhandlercontextconsistency_test_ctx_has_redis"
     },
     {
       "relation": "method",
@@ -4583,9 +4583,9 @@
       "source_file": "tests/test_rmq_adapter.py",
       "source_location": "L158",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_rmq_adapter_testhandlercontextconsistency",
-      "target": "tests_test_rmq_adapter_testhandlercontextconsistency_test_ctx_has_message_none",
-      "confidence_score": 1.0
+      "target": "tests_test_rmq_adapter_testhandlercontextconsistency_test_ctx_has_message_none"
     },
     {
       "relation": "rationale_for",
@@ -4593,9 +4593,9 @@
       "source_file": "tests/test_rmq_adapter.py",
       "source_location": "L141",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_rmq_adapter_rationale_141",
-      "target": "tests_test_rmq_adapter_testhandlercontextconsistency",
-      "confidence_score": 1.0
+      "target": "tests_test_rmq_adapter_testhandlercontextconsistency"
     },
     {
       "relation": "uses",
@@ -4603,9 +4603,9 @@
       "source_file": "tests/test_rmq_adapter.py",
       "source_location": "L9",
       "weight": 0.8,
+      "confidence_score": 0.5,
       "source": "tests_test_rmq_adapter_testhandlercontextconsistency",
-      "target": "adapters_rmq_messagehandler",
-      "confidence_score": 0.5
+      "target": "adapters_rmq_messagehandler"
     },
     {
       "relation": "uses",
@@ -4613,9 +4613,9 @@
       "source_file": "tests/test_rmq_adapter.py",
       "source_location": "L10",
       "weight": 0.8,
+      "confidence_score": 0.5,
       "source": "tests_test_rmq_adapter_testhandlercontextconsistency",
-      "target": "aethon_idempotent_consumer_context_handlercontext",
-      "confidence_score": 0.5
+      "target": "aethon_idempotent_consumer_context_handlercontext"
     },
     {
       "relation": "calls",
@@ -4624,9 +4624,9 @@
       "source_file": "tests/test_rmq_adapter.py",
       "source_location": "L151",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_rmq_adapter_testhandlercontextconsistency_test_ctx_has_redis",
-      "target": "tests_test_rmq_adapter_testhandlercontextconsistency_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_rmq_adapter_testhandlercontextconsistency_redis"
     },
     {
       "relation": "calls",
@@ -4635,9 +4635,9 @@
       "source_file": "tests/test_rmq_adapter.py",
       "source_location": "L159",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_rmq_adapter_testhandlercontextconsistency_test_ctx_has_message_none",
-      "target": "tests_test_rmq_adapter_testhandlercontextconsistency_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_rmq_adapter_testhandlercontextconsistency_redis"
     },
     {
       "relation": "contains",
@@ -4655,9 +4655,9 @@
       "source_file": "tests/test_context.py",
       "source_location": "L40",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_context_py",
-      "target": "tests_test_context_testhandlercontextv020",
-      "confidence_score": 1.0
+      "target": "tests_test_context_testhandlercontextv020"
     },
     {
       "relation": "rationale_for",
@@ -4748,9 +4748,9 @@
       "source_file": "tests/test_context.py",
       "source_location": "L43",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_context_testhandlercontextv020",
-      "target": "tests_test_context_testhandlercontextv020_test_backward_compat_three_fields",
-      "confidence_score": 1.0
+      "target": "tests_test_context_testhandlercontextv020_test_backward_compat_three_fields"
     },
     {
       "relation": "method",
@@ -4758,9 +4758,9 @@
       "source_file": "tests/test_context.py",
       "source_location": "L49",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_context_testhandlercontextv020",
-      "target": "tests_test_context_testhandlercontextv020_test_redis_field",
-      "confidence_score": 1.0
+      "target": "tests_test_context_testhandlercontextv020_test_redis_field"
     },
     {
       "relation": "method",
@@ -4768,9 +4768,9 @@
       "source_file": "tests/test_context.py",
       "source_location": "L59",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_context_testhandlercontextv020",
-      "target": "tests_test_context_testhandlercontextv020_test_message_field",
-      "confidence_score": 1.0
+      "target": "tests_test_context_testhandlercontextv020_test_message_field"
     },
     {
       "relation": "method",
@@ -4778,9 +4778,9 @@
       "source_file": "tests/test_context.py",
       "source_location": "L69",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_context_testhandlercontextv020",
-      "target": "tests_test_context_testhandlercontextv020_test_frozen_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_context_testhandlercontextv020_test_frozen_redis"
     },
     {
       "relation": "method",
@@ -4788,9 +4788,9 @@
       "source_file": "tests/test_context.py",
       "source_location": "L79",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_context_testhandlercontextv020",
-      "target": "tests_test_context_testhandlercontextv020_test_frozen_message",
-      "confidence_score": 1.0
+      "target": "tests_test_context_testhandlercontextv020_test_frozen_message"
     },
     {
       "relation": "rationale_for",
@@ -4798,9 +4798,9 @@
       "source_file": "tests/test_context.py",
       "source_location": "L41",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_context_rationale_41",
-      "target": "tests_test_context_testhandlercontextv020",
-      "confidence_score": 1.0
+      "target": "tests_test_context_testhandlercontextv020"
     },
     {
       "relation": "uses",
@@ -4808,9 +4808,9 @@
       "source_file": "tests/test_context.py",
       "source_location": "L10",
       "weight": 0.8,
+      "confidence_score": 0.5,
       "source": "tests_test_context_testhandlercontextv020",
-      "target": "aethon_idempotent_consumer_context_handlercontext",
-      "confidence_score": 0.5
+      "target": "aethon_idempotent_consumer_context_handlercontext"
     },
     {
       "relation": "calls",
@@ -4873,9 +4873,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L17",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_concreteasync",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_concreteasync"
     },
     {
       "relation": "contains",
@@ -4883,9 +4883,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L43",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_expected_state",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_expected_state"
     },
     {
       "relation": "contains",
@@ -4893,9 +4893,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L26",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_failingasync",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_failingasync"
     },
     {
       "relation": "contains",
@@ -4903,9 +4903,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L35",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_recordingasync",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_recordingasync"
     },
     {
       "relation": "contains",
@@ -4913,9 +4913,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L53",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_make_message",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_make_message"
     },
     {
       "relation": "contains",
@@ -4923,9 +4923,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L67",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_redis"
     },
     {
       "relation": "contains",
@@ -4933,9 +4933,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L75",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_body",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_body"
     },
     {
       "relation": "contains",
@@ -4943,9 +4943,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L99",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_testconstructorvalidation",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_testconstructorvalidation"
     },
     {
       "relation": "contains",
@@ -4953,9 +4953,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L128",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_testcallgate",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_testcallgate"
     },
     {
       "relation": "contains",
@@ -4963,9 +4963,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L130",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_test_success_acks",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_test_success_acks"
     },
     {
       "relation": "contains",
@@ -4973,9 +4973,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L139",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_test_malformed_json_acks",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_test_malformed_json_acks"
     },
     {
       "relation": "contains",
@@ -4983,9 +4983,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L151",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_test_empty_trace_id_nacks_no_requeue",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_test_empty_trace_id_nacks_no_requeue"
     },
     {
       "relation": "contains",
@@ -4993,9 +4993,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L159",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_test_no_trace_id_sentinel_nacks",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_test_no_trace_id_sentinel_nacks"
     },
     {
       "relation": "contains",
@@ -5003,9 +5003,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L167",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_test_budget_exhausted_nacks_no_requeue",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_test_budget_exhausted_nacks_no_requeue"
     },
     {
       "relation": "contains",
@@ -5013,9 +5013,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L175",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_test_dedup_rejection_acks",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_test_dedup_rejection_acks"
     },
     {
       "relation": "contains",
@@ -5023,9 +5023,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L183",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_test_guard_rejection_acks",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_test_guard_rejection_acks"
     },
     {
       "relation": "contains",
@@ -5033,9 +5033,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L194",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_teststoryidextraction",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_teststoryidextraction"
     },
     {
       "relation": "contains",
@@ -5043,9 +5043,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L196",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_test_top_level_story_id",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_test_top_level_story_id"
     },
     {
       "relation": "contains",
@@ -5053,9 +5053,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L205",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_test_nested_story_id_fallback",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_test_nested_story_id_fallback"
     },
     {
       "relation": "contains",
@@ -5063,9 +5063,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L217",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_testhandlercontext",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_testhandlercontext"
     },
     {
       "relation": "contains",
@@ -5073,9 +5073,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L219",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_test_ctx_has_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_test_ctx_has_redis"
     },
     {
       "relation": "contains",
@@ -5083,9 +5083,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L228",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_test_ctx_has_message_body",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_test_ctx_has_message_body"
     },
     {
       "relation": "contains",
@@ -5093,9 +5093,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L239",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_test_ctx_has_snapshot",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_test_ctx_has_snapshot"
     },
     {
       "relation": "contains",
@@ -5103,9 +5103,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L253",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_testfailurehandling",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_testfailurehandling"
     },
     {
       "relation": "contains",
@@ -5113,9 +5113,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L255",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_test_handler_failure_nacks_with_requeue",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_test_handler_failure_nacks_with_requeue"
     },
     {
       "relation": "contains",
@@ -5123,9 +5123,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L265",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_test_handler_failure_at_max_nacks_no_requeue",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_test_handler_failure_at_max_nacks_no_requeue"
     },
     {
       "relation": "contains",
@@ -5133,9 +5133,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L275",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_test_cleanup_failure_nacks_no_requeue",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_test_cleanup_failure_nacks_no_requeue"
     },
     {
       "relation": "contains",
@@ -5143,9 +5143,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L285",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_test_on_failure_called",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_test_on_failure_called"
     },
     {
       "relation": "contains",
@@ -5153,9 +5153,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L302",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_testotelpropagation",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_testotelpropagation"
     },
     {
       "relation": "contains",
@@ -5163,9 +5163,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L304",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_test_otel_attach_called_when_headers_present",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_test_otel_attach_called_when_headers_present"
     },
     {
       "relation": "contains",
@@ -5173,9 +5173,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L331",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_py",
-      "target": "tests_test_async_rmq_adapter_test_otel_skipped_when_not_installed",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_test_otel_skipped_when_not_installed"
     },
     {
       "relation": "rationale_for",
@@ -5183,9 +5183,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_rationale_1",
-      "target": "tests_test_async_rmq_adapter_py",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_py"
     },
     {
       "relation": "inherits",
@@ -5193,9 +5193,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L17",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_concreteasync",
-      "target": "asyncmessagehandler",
-      "confidence_score": 1.0
+      "target": "asyncmessagehandler"
     },
     {
       "relation": "method",
@@ -5203,9 +5203,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L22",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_concreteasync",
-      "target": "tests_test_async_rmq_adapter_concreteasync_handle",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_concreteasync_handle"
     },
     {
       "relation": "calls",
@@ -5214,9 +5214,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L102",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_testconstructorvalidation_test_rejects_none_redis",
-      "target": "tests_test_async_rmq_adapter_concreteasync",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_concreteasync"
     },
     {
       "relation": "calls",
@@ -5225,9 +5225,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L106",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_testconstructorvalidation_test_rejects_non_callable_guard",
-      "target": "tests_test_async_rmq_adapter_concreteasync",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_concreteasync"
     },
     {
       "relation": "calls",
@@ -5236,9 +5236,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L121",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_testconstructorvalidation_test_valid_construction",
-      "target": "tests_test_async_rmq_adapter_concreteasync",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_concreteasync"
     },
     {
       "relation": "calls",
@@ -5247,9 +5247,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L132",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_success_acks",
-      "target": "tests_test_async_rmq_adapter_concreteasync",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_concreteasync"
     },
     {
       "relation": "calls",
@@ -5258,9 +5258,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L141",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_malformed_json_acks",
-      "target": "tests_test_async_rmq_adapter_concreteasync",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_concreteasync"
     },
     {
       "relation": "calls",
@@ -5269,9 +5269,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L153",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_empty_trace_id_nacks_no_requeue",
-      "target": "tests_test_async_rmq_adapter_concreteasync",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_concreteasync"
     },
     {
       "relation": "calls",
@@ -5280,9 +5280,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L161",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_no_trace_id_sentinel_nacks",
-      "target": "tests_test_async_rmq_adapter_concreteasync",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_concreteasync"
     },
     {
       "relation": "calls",
@@ -5291,9 +5291,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L169",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_budget_exhausted_nacks_no_requeue",
-      "target": "tests_test_async_rmq_adapter_concreteasync",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_concreteasync"
     },
     {
       "relation": "calls",
@@ -5302,9 +5302,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L177",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_dedup_rejection_acks",
-      "target": "tests_test_async_rmq_adapter_concreteasync",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_concreteasync"
     },
     {
       "relation": "calls",
@@ -5313,9 +5313,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L185",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_guard_rejection_acks",
-      "target": "tests_test_async_rmq_adapter_concreteasync",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_concreteasync"
     },
     {
       "relation": "calls",
@@ -5324,9 +5324,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L306",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_otel_attach_called_when_headers_present",
-      "target": "tests_test_async_rmq_adapter_concreteasync",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_concreteasync"
     },
     {
       "relation": "calls",
@@ -5335,9 +5335,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L333",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_otel_skipped_when_not_installed",
-      "target": "tests_test_async_rmq_adapter_concreteasync",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_concreteasync"
     },
     {
       "relation": "uses",
@@ -5345,9 +5345,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L10",
       "weight": 0.8,
+      "confidence_score": 0.5,
       "source": "tests_test_async_rmq_adapter_concreteasync",
-      "target": "adapters_async_rmq_asyncmessagehandler",
-      "confidence_score": 0.5
+      "target": "adapters_async_rmq_asyncmessagehandler"
     },
     {
       "relation": "uses",
@@ -5355,9 +5355,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L11",
       "weight": 0.8,
+      "confidence_score": 0.5,
       "source": "tests_test_async_rmq_adapter_concreteasync",
-      "target": "aethon_idempotent_consumer_context_handlercontext",
-      "confidence_score": 0.5
+      "target": "aethon_idempotent_consumer_context_handlercontext"
     },
     {
       "relation": "inherits",
@@ -5365,9 +5365,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L26",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_failingasync",
-      "target": "asyncmessagehandler",
-      "confidence_score": 1.0
+      "target": "asyncmessagehandler"
     },
     {
       "relation": "inherits",
@@ -5375,9 +5375,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L35",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_recordingasync",
-      "target": "asyncmessagehandler",
-      "confidence_score": 1.0
+      "target": "asyncmessagehandler"
     },
     {
       "relation": "method",
@@ -5385,9 +5385,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L31",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_failingasync",
-      "target": "tests_test_async_rmq_adapter_failingasync_handle",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_failingasync_handle"
     },
     {
       "relation": "calls",
@@ -5396,9 +5396,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L258",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_handler_failure_nacks_with_requeue",
-      "target": "tests_test_async_rmq_adapter_failingasync",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_failingasync"
     },
     {
       "relation": "calls",
@@ -5407,9 +5407,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L268",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_handler_failure_at_max_nacks_no_requeue",
-      "target": "tests_test_async_rmq_adapter_failingasync",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_failingasync"
     },
     {
       "relation": "calls",
@@ -5418,9 +5418,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L278",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_cleanup_failure_nacks_no_requeue",
-      "target": "tests_test_async_rmq_adapter_failingasync",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_failingasync"
     },
     {
       "relation": "calls",
@@ -5429,9 +5429,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L288",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_on_failure_called",
-      "target": "tests_test_async_rmq_adapter_failingasync",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_failingasync"
     },
     {
       "relation": "uses",
@@ -5439,9 +5439,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L10",
       "weight": 0.8,
+      "confidence_score": 0.5,
       "source": "tests_test_async_rmq_adapter_failingasync",
-      "target": "adapters_async_rmq_asyncmessagehandler",
-      "confidence_score": 0.5
+      "target": "adapters_async_rmq_asyncmessagehandler"
     },
     {
       "relation": "uses",
@@ -5449,9 +5449,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L11",
       "weight": 0.8,
+      "confidence_score": 0.5,
       "source": "tests_test_async_rmq_adapter_failingasync",
-      "target": "aethon_idempotent_consumer_context_handlercontext",
-      "confidence_score": 0.5
+      "target": "aethon_idempotent_consumer_context_handlercontext"
     },
     {
       "relation": "method",
@@ -5459,9 +5459,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L38",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_recordingasync",
-      "target": "tests_test_async_rmq_adapter_recordingasync_init",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_recordingasync_init"
     },
     {
       "relation": "method",
@@ -5469,9 +5469,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L46",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_recordingasync",
-      "target": "tests_test_async_rmq_adapter_recordingasync_handle",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_recordingasync_handle"
     },
     {
       "relation": "calls",
@@ -5480,9 +5480,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L198",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_top_level_story_id",
-      "target": "tests_test_async_rmq_adapter_recordingasync",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_recordingasync"
     },
     {
       "relation": "calls",
@@ -5491,9 +5491,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L207",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_nested_story_id_fallback",
-      "target": "tests_test_async_rmq_adapter_recordingasync",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_recordingasync"
     },
     {
       "relation": "calls",
@@ -5502,9 +5502,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L221",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_ctx_has_redis",
-      "target": "tests_test_async_rmq_adapter_recordingasync",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_recordingasync"
     },
     {
       "relation": "calls",
@@ -5513,9 +5513,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L230",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_ctx_has_message_body",
-      "target": "tests_test_async_rmq_adapter_recordingasync",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_recordingasync"
     },
     {
       "relation": "calls",
@@ -5524,9 +5524,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L242",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_ctx_has_snapshot",
-      "target": "tests_test_async_rmq_adapter_recordingasync",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_recordingasync"
     },
     {
       "relation": "rationale_for",
@@ -5534,9 +5534,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L36",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_rationale_36",
-      "target": "tests_test_async_rmq_adapter_recordingasync",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_recordingasync"
     },
     {
       "relation": "uses",
@@ -5544,9 +5544,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L10",
       "weight": 0.8,
+      "confidence_score": 0.5,
       "source": "tests_test_async_rmq_adapter_recordingasync",
-      "target": "adapters_async_rmq_asyncmessagehandler",
-      "confidence_score": 0.5
+      "target": "adapters_async_rmq_asyncmessagehandler"
     },
     {
       "relation": "uses",
@@ -5554,9 +5554,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L11",
       "weight": 0.8,
+      "confidence_score": 0.5,
       "source": "tests_test_async_rmq_adapter_recordingasync",
-      "target": "aethon_idempotent_consumer_context_handlercontext",
-      "confidence_score": 0.5
+      "target": "aethon_idempotent_consumer_context_handlercontext"
     },
     {
       "relation": "calls",
@@ -5565,9 +5565,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L133",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_success_acks",
-      "target": "tests_test_async_rmq_adapter_make_message",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_make_message"
     },
     {
       "relation": "calls",
@@ -5576,9 +5576,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L154",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_empty_trace_id_nacks_no_requeue",
-      "target": "tests_test_async_rmq_adapter_make_message",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_make_message"
     },
     {
       "relation": "calls",
@@ -5587,9 +5587,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L162",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_no_trace_id_sentinel_nacks",
-      "target": "tests_test_async_rmq_adapter_make_message",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_make_message"
     },
     {
       "relation": "calls",
@@ -5598,9 +5598,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L170",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_budget_exhausted_nacks_no_requeue",
-      "target": "tests_test_async_rmq_adapter_make_message",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_make_message"
     },
     {
       "relation": "calls",
@@ -5609,9 +5609,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L178",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_dedup_rejection_acks",
-      "target": "tests_test_async_rmq_adapter_make_message",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_make_message"
     },
     {
       "relation": "calls",
@@ -5620,9 +5620,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L186",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_guard_rejection_acks",
-      "target": "tests_test_async_rmq_adapter_make_message",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_make_message"
     },
     {
       "relation": "calls",
@@ -5631,9 +5631,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L199",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_top_level_story_id",
-      "target": "tests_test_async_rmq_adapter_make_message",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_make_message"
     },
     {
       "relation": "calls",
@@ -5642,9 +5642,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L208",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_nested_story_id_fallback",
-      "target": "tests_test_async_rmq_adapter_make_message",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_make_message"
     },
     {
       "relation": "calls",
@@ -5653,9 +5653,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L222",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_ctx_has_redis",
-      "target": "tests_test_async_rmq_adapter_make_message",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_make_message"
     },
     {
       "relation": "calls",
@@ -5664,9 +5664,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L232",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_ctx_has_message_body",
-      "target": "tests_test_async_rmq_adapter_make_message",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_make_message"
     },
     {
       "relation": "calls",
@@ -5675,9 +5675,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L243",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_ctx_has_snapshot",
-      "target": "tests_test_async_rmq_adapter_make_message",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_make_message"
     },
     {
       "relation": "calls",
@@ -5686,9 +5686,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L259",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_handler_failure_nacks_with_requeue",
-      "target": "tests_test_async_rmq_adapter_make_message",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_make_message"
     },
     {
       "relation": "calls",
@@ -5697,9 +5697,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L269",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_handler_failure_at_max_nacks_no_requeue",
-      "target": "tests_test_async_rmq_adapter_make_message",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_make_message"
     },
     {
       "relation": "calls",
@@ -5708,9 +5708,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L279",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_cleanup_failure_nacks_no_requeue",
-      "target": "tests_test_async_rmq_adapter_make_message",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_make_message"
     },
     {
       "relation": "calls",
@@ -5719,9 +5719,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L290",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_on_failure_called",
-      "target": "tests_test_async_rmq_adapter_make_message",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_make_message"
     },
     {
       "relation": "calls",
@@ -5730,9 +5730,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L308",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_otel_attach_called_when_headers_present",
-      "target": "tests_test_async_rmq_adapter_make_message",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_make_message"
     },
     {
       "relation": "calls",
@@ -5741,9 +5741,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L335",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_otel_skipped_when_not_installed",
-      "target": "tests_test_async_rmq_adapter_make_message",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_make_message"
     },
     {
       "relation": "rationale_for",
@@ -5751,9 +5751,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L58",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_rationale_58",
-      "target": "tests_test_async_rmq_adapter_make_message",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_make_message"
     },
     {
       "relation": "calls",
@@ -5762,9 +5762,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L131",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_success_acks",
-      "target": "tests_test_async_rmq_adapter_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_redis"
     },
     {
       "relation": "calls",
@@ -5773,9 +5773,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L140",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_malformed_json_acks",
-      "target": "tests_test_async_rmq_adapter_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_redis"
     },
     {
       "relation": "calls",
@@ -5784,9 +5784,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L152",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_empty_trace_id_nacks_no_requeue",
-      "target": "tests_test_async_rmq_adapter_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_redis"
     },
     {
       "relation": "calls",
@@ -5795,9 +5795,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L160",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_no_trace_id_sentinel_nacks",
-      "target": "tests_test_async_rmq_adapter_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_redis"
     },
     {
       "relation": "calls",
@@ -5806,9 +5806,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L168",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_budget_exhausted_nacks_no_requeue",
-      "target": "tests_test_async_rmq_adapter_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_redis"
     },
     {
       "relation": "calls",
@@ -5817,9 +5817,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L176",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_dedup_rejection_acks",
-      "target": "tests_test_async_rmq_adapter_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_redis"
     },
     {
       "relation": "calls",
@@ -5828,9 +5828,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L184",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_guard_rejection_acks",
-      "target": "tests_test_async_rmq_adapter_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_redis"
     },
     {
       "relation": "calls",
@@ -5839,9 +5839,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L197",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_top_level_story_id",
-      "target": "tests_test_async_rmq_adapter_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_redis"
     },
     {
       "relation": "calls",
@@ -5850,9 +5850,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L206",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_nested_story_id_fallback",
-      "target": "tests_test_async_rmq_adapter_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_redis"
     },
     {
       "relation": "calls",
@@ -5861,9 +5861,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L220",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_ctx_has_redis",
-      "target": "tests_test_async_rmq_adapter_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_redis"
     },
     {
       "relation": "calls",
@@ -5872,9 +5872,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L229",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_ctx_has_message_body",
-      "target": "tests_test_async_rmq_adapter_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_redis"
     },
     {
       "relation": "calls",
@@ -5883,9 +5883,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L240",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_ctx_has_snapshot",
-      "target": "tests_test_async_rmq_adapter_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_redis"
     },
     {
       "relation": "calls",
@@ -5894,9 +5894,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L256",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_handler_failure_nacks_with_requeue",
-      "target": "tests_test_async_rmq_adapter_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_redis"
     },
     {
       "relation": "calls",
@@ -5905,9 +5905,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L266",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_handler_failure_at_max_nacks_no_requeue",
-      "target": "tests_test_async_rmq_adapter_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_redis"
     },
     {
       "relation": "calls",
@@ -5916,9 +5916,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L276",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_cleanup_failure_nacks_no_requeue",
-      "target": "tests_test_async_rmq_adapter_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_redis"
     },
     {
       "relation": "calls",
@@ -5927,9 +5927,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L286",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_on_failure_called",
-      "target": "tests_test_async_rmq_adapter_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_redis"
     },
     {
       "relation": "calls",
@@ -5938,9 +5938,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L305",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_otel_attach_called_when_headers_present",
-      "target": "tests_test_async_rmq_adapter_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_redis"
     },
     {
       "relation": "calls",
@@ -5949,9 +5949,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L332",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_otel_skipped_when_not_installed",
-      "target": "tests_test_async_rmq_adapter_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_redis"
     },
     {
       "relation": "calls",
@@ -5960,9 +5960,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L133",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_success_acks",
-      "target": "tests_test_async_rmq_adapter_body",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_body"
     },
     {
       "relation": "calls",
@@ -5971,9 +5971,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L154",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_empty_trace_id_nacks_no_requeue",
-      "target": "tests_test_async_rmq_adapter_body",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_body"
     },
     {
       "relation": "calls",
@@ -5982,9 +5982,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L162",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_no_trace_id_sentinel_nacks",
-      "target": "tests_test_async_rmq_adapter_body",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_body"
     },
     {
       "relation": "calls",
@@ -5993,9 +5993,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L170",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_budget_exhausted_nacks_no_requeue",
-      "target": "tests_test_async_rmq_adapter_body",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_body"
     },
     {
       "relation": "calls",
@@ -6004,9 +6004,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L178",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_dedup_rejection_acks",
-      "target": "tests_test_async_rmq_adapter_body",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_body"
     },
     {
       "relation": "calls",
@@ -6015,9 +6015,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L186",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_guard_rejection_acks",
-      "target": "tests_test_async_rmq_adapter_body",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_body"
     },
     {
       "relation": "calls",
@@ -6026,9 +6026,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L199",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_top_level_story_id",
-      "target": "tests_test_async_rmq_adapter_body",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_body"
     },
     {
       "relation": "calls",
@@ -6037,9 +6037,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L208",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_nested_story_id_fallback",
-      "target": "tests_test_async_rmq_adapter_body",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_body"
     },
     {
       "relation": "calls",
@@ -6048,9 +6048,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L222",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_ctx_has_redis",
-      "target": "tests_test_async_rmq_adapter_body",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_body"
     },
     {
       "relation": "calls",
@@ -6059,9 +6059,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L231",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_ctx_has_message_body",
-      "target": "tests_test_async_rmq_adapter_body",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_body"
     },
     {
       "relation": "calls",
@@ -6070,9 +6070,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L243",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_ctx_has_snapshot",
-      "target": "tests_test_async_rmq_adapter_body",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_body"
     },
     {
       "relation": "calls",
@@ -6081,9 +6081,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L259",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_handler_failure_nacks_with_requeue",
-      "target": "tests_test_async_rmq_adapter_body",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_body"
     },
     {
       "relation": "calls",
@@ -6092,9 +6092,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L269",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_handler_failure_at_max_nacks_no_requeue",
-      "target": "tests_test_async_rmq_adapter_body",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_body"
     },
     {
       "relation": "calls",
@@ -6103,9 +6103,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L279",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_cleanup_failure_nacks_no_requeue",
-      "target": "tests_test_async_rmq_adapter_body",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_body"
     },
     {
       "relation": "calls",
@@ -6114,9 +6114,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L290",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_on_failure_called",
-      "target": "tests_test_async_rmq_adapter_body",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_body"
     },
     {
       "relation": "calls",
@@ -6125,9 +6125,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L308",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_otel_attach_called_when_headers_present",
-      "target": "tests_test_async_rmq_adapter_body",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_body"
     },
     {
       "relation": "calls",
@@ -6136,9 +6136,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L335",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_test_otel_skipped_when_not_installed",
-      "target": "tests_test_async_rmq_adapter_body",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_body"
     },
     {
       "relation": "method",
@@ -6146,9 +6146,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L100",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_testconstructorvalidation",
-      "target": "tests_test_async_rmq_adapter_testconstructorvalidation_test_rejects_none_redis",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_testconstructorvalidation_test_rejects_none_redis"
     },
     {
       "relation": "method",
@@ -6156,9 +6156,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L104",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_testconstructorvalidation",
-      "target": "tests_test_async_rmq_adapter_testconstructorvalidation_test_rejects_non_callable_guard",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_testconstructorvalidation_test_rejects_non_callable_guard"
     },
     {
       "relation": "method",
@@ -6166,9 +6166,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L108",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_testconstructorvalidation",
-      "target": "tests_test_async_rmq_adapter_testconstructorvalidation_test_rejects_empty_expected_state",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_testconstructorvalidation_test_rejects_empty_expected_state"
     },
     {
       "relation": "method",
@@ -6176,9 +6176,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L120",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_async_rmq_adapter_testconstructorvalidation",
-      "target": "tests_test_async_rmq_adapter_testconstructorvalidation_test_valid_construction",
-      "confidence_score": 1.0
+      "target": "tests_test_async_rmq_adapter_testconstructorvalidation_test_valid_construction"
     },
     {
       "relation": "uses",
@@ -6186,9 +6186,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L10",
       "weight": 0.8,
+      "confidence_score": 0.5,
       "source": "tests_test_async_rmq_adapter_testconstructorvalidation",
-      "target": "adapters_async_rmq_asyncmessagehandler",
-      "confidence_score": 0.5
+      "target": "adapters_async_rmq_asyncmessagehandler"
     },
     {
       "relation": "uses",
@@ -6196,9 +6196,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L11",
       "weight": 0.8,
+      "confidence_score": 0.5,
       "source": "tests_test_async_rmq_adapter_testconstructorvalidation",
-      "target": "aethon_idempotent_consumer_context_handlercontext",
-      "confidence_score": 0.5
+      "target": "aethon_idempotent_consumer_context_handlercontext"
     },
     {
       "relation": "uses",
@@ -6206,9 +6206,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L10",
       "weight": 0.8,
+      "confidence_score": 0.5,
       "source": "tests_test_async_rmq_adapter_testcallgate",
-      "target": "adapters_async_rmq_asyncmessagehandler",
-      "confidence_score": 0.5
+      "target": "adapters_async_rmq_asyncmessagehandler"
     },
     {
       "relation": "uses",
@@ -6216,9 +6216,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L11",
       "weight": 0.8,
+      "confidence_score": 0.5,
       "source": "tests_test_async_rmq_adapter_testcallgate",
-      "target": "aethon_idempotent_consumer_context_handlercontext",
-      "confidence_score": 0.5
+      "target": "aethon_idempotent_consumer_context_handlercontext"
     },
     {
       "relation": "uses",
@@ -6226,9 +6226,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L10",
       "weight": 0.8,
+      "confidence_score": 0.5,
       "source": "tests_test_async_rmq_adapter_teststoryidextraction",
-      "target": "adapters_async_rmq_asyncmessagehandler",
-      "confidence_score": 0.5
+      "target": "adapters_async_rmq_asyncmessagehandler"
     },
     {
       "relation": "uses",
@@ -6236,9 +6236,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L11",
       "weight": 0.8,
+      "confidence_score": 0.5,
       "source": "tests_test_async_rmq_adapter_teststoryidextraction",
-      "target": "aethon_idempotent_consumer_context_handlercontext",
-      "confidence_score": 0.5
+      "target": "aethon_idempotent_consumer_context_handlercontext"
     },
     {
       "relation": "uses",
@@ -6246,9 +6246,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L10",
       "weight": 0.8,
+      "confidence_score": 0.5,
       "source": "tests_test_async_rmq_adapter_testhandlercontext",
-      "target": "adapters_async_rmq_asyncmessagehandler",
-      "confidence_score": 0.5
+      "target": "adapters_async_rmq_asyncmessagehandler"
     },
     {
       "relation": "uses",
@@ -6256,9 +6256,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L11",
       "weight": 0.8,
+      "confidence_score": 0.5,
       "source": "tests_test_async_rmq_adapter_testhandlercontext",
-      "target": "aethon_idempotent_consumer_context_handlercontext",
-      "confidence_score": 0.5
+      "target": "aethon_idempotent_consumer_context_handlercontext"
     },
     {
       "relation": "uses",
@@ -6266,9 +6266,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L10",
       "weight": 0.8,
+      "confidence_score": 0.5,
       "source": "tests_test_async_rmq_adapter_testfailurehandling",
-      "target": "adapters_async_rmq_asyncmessagehandler",
-      "confidence_score": 0.5
+      "target": "adapters_async_rmq_asyncmessagehandler"
     },
     {
       "relation": "uses",
@@ -6276,9 +6276,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L11",
       "weight": 0.8,
+      "confidence_score": 0.5,
       "source": "tests_test_async_rmq_adapter_testfailurehandling",
-      "target": "aethon_idempotent_consumer_context_handlercontext",
-      "confidence_score": 0.5
+      "target": "aethon_idempotent_consumer_context_handlercontext"
     },
     {
       "relation": "uses",
@@ -6286,9 +6286,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L10",
       "weight": 0.8,
+      "confidence_score": 0.5,
       "source": "tests_test_async_rmq_adapter_testotelpropagation",
-      "target": "adapters_async_rmq_asyncmessagehandler",
-      "confidence_score": 0.5
+      "target": "adapters_async_rmq_asyncmessagehandler"
     },
     {
       "relation": "uses",
@@ -6296,9 +6296,9 @@
       "source_file": "tests/test_async_rmq_adapter.py",
       "source_location": "L11",
       "weight": 0.8,
+      "confidence_score": 0.5,
       "source": "tests_test_async_rmq_adapter_testotelpropagation",
-      "target": "aethon_idempotent_consumer_context_handlercontext",
-      "confidence_score": 0.5
+      "target": "aethon_idempotent_consumer_context_handlercontext"
     },
     {
       "relation": "contains",
@@ -6822,9 +6822,9 @@
       "source_file": "src/aethon_idempotent_consumer/core.py",
       "source_location": "L36",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "aethon_idempotent_consumer_core_rationale_36",
-      "target": "aethon_idempotent_consumer_core_dlqrequired",
-      "confidence_score": 1.0
+      "target": "aethon_idempotent_consumer_core_dlqrequired"
     },
     {
       "relation": "uses",
@@ -6895,9 +6895,9 @@
       "source_file": "src/aethon_idempotent_consumer/core.py",
       "source_location": "L44",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "aethon_idempotent_consumer_core_rationale_44",
-      "target": "aethon_idempotent_consumer_core_dedup_key",
-      "confidence_score": 1.0
+      "target": "aethon_idempotent_consumer_core_dedup_key"
     },
     {
       "relation": "rationale_for",
@@ -6937,9 +6937,9 @@
       "source_file": "src/aethon_idempotent_consumer/core.py",
       "source_location": "L49",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "aethon_idempotent_consumer_core_rationale_49",
-      "target": "aethon_idempotent_consumer_core_retry_key",
-      "confidence_score": 1.0
+      "target": "aethon_idempotent_consumer_core_retry_key"
     },
     {
       "relation": "rationale_for",
@@ -6957,9 +6957,9 @@
       "source_file": "src/aethon_idempotent_consumer/core.py",
       "source_location": "L58",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "aethon_idempotent_consumer_core_rationale_58",
-      "target": "aethon_idempotent_consumer_core_check_retry_budget",
-      "confidence_score": 1.0
+      "target": "aethon_idempotent_consumer_core_check_retry_budget"
     },
     {
       "relation": "calls",
@@ -7010,9 +7010,9 @@
       "source_file": "src/aethon_idempotent_consumer/core.py",
       "source_location": "L80",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "aethon_idempotent_consumer_core_rationale_80",
-      "target": "aethon_idempotent_consumer_core_cleanup_and_increment",
-      "confidence_score": 1.0
+      "target": "aethon_idempotent_consumer_core_cleanup_and_increment"
     },
     {
       "relation": "calls",
@@ -7063,9 +7063,9 @@
       "source_file": "src/aethon_idempotent_consumer/core.py",
       "source_location": "L101",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "aethon_idempotent_consumer_core_rationale_101",
-      "target": "aethon_idempotent_consumer_core_idempotent_consumer",
-      "confidence_score": 1.0
+      "target": "aethon_idempotent_consumer_core_idempotent_consumer"
     },
     {
       "relation": "calls",
@@ -7136,9 +7136,9 @@
       "source_file": "src/aethon_idempotent_consumer/context.py",
       "source_location": "L19",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "aethon_idempotent_consumer_context_rationale_19",
-      "target": "aethon_idempotent_consumer_context_handlercontext",
-      "confidence_score": 1.0
+      "target": "aethon_idempotent_consumer_context_handlercontext"
     },
     {
       "relation": "uses",
@@ -7156,9 +7156,9 @@
       "source_file": "src/aethon_idempotent_consumer/adapters/async_rmq.py",
       "source_location": "L19",
       "weight": 0.8,
+      "confidence_score": 0.5,
       "source": "adapters_async_rmq_asyncmessagehandler",
-      "target": "aethon_idempotent_consumer_context_handlercontext",
-      "confidence_score": 0.5
+      "target": "aethon_idempotent_consumer_context_handlercontext"
     },
     {
       "relation": "uses",
@@ -7289,9 +7289,9 @@
       "source_file": "src/aethon_idempotent_consumer/adapters/rmq.py",
       "source_location": "L30",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "adapters_rmq_rationale_30",
-      "target": "adapters_rmq_messagehandler",
-      "confidence_score": 1.0
+      "target": "adapters_rmq_messagehandler"
     },
     {
       "relation": "rationale_for",
@@ -7309,9 +7309,9 @@
       "source_file": "src/aethon_idempotent_consumer/adapters/rmq.py",
       "source_location": "L40",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "adapters_rmq_rationale_40",
-      "target": "adapters_rmq_messagehandler_init",
-      "confidence_score": 1.0
+      "target": "adapters_rmq_messagehandler_init"
     },
     {
       "relation": "rationale_for",
@@ -7351,9 +7351,9 @@
       "source_file": "src/aethon_idempotent_consumer/adapters/rmq.py",
       "source_location": "L74",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "adapters_rmq_rationale_74",
-      "target": "adapters_rmq_messagehandler_on_failure",
-      "confidence_score": 1.0
+      "target": "adapters_rmq_messagehandler_on_failure"
     },
     {
       "relation": "rationale_for",
@@ -7371,9 +7371,9 @@
       "source_file": "src/aethon_idempotent_consumer/adapters/rmq.py",
       "source_location": "L87",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "adapters_rmq_rationale_87",
-      "target": "adapters_rmq_messagehandler_process_message",
-      "confidence_score": 1.0
+      "target": "adapters_rmq_messagehandler_process_message"
     },
     {
       "relation": "rationale_for",
@@ -7391,9 +7391,9 @@
       "source_file": "src/aethon_idempotent_consumer/adapters/async_rmq.py",
       "source_location": "L47",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_aethon_idempotent_consumer_adapters_async_rmq_py",
-      "target": "adapters_async_rmq_asyncmessagehandler",
-      "confidence_score": 1.0
+      "target": "adapters_async_rmq_asyncmessagehandler"
     },
     {
       "relation": "contains",
@@ -7401,9 +7401,9 @@
       "source_file": "src/aethon_idempotent_consumer/adapters/async_rmq.py",
       "source_location": "L95",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_aethon_idempotent_consumer_adapters_async_rmq_py",
-      "target": "adapters_async_rmq_expected_state",
-      "confidence_score": 1.0
+      "target": "adapters_async_rmq_expected_state"
     },
     {
       "relation": "contains",
@@ -7411,9 +7411,9 @@
       "source_file": "src/aethon_idempotent_consumer/adapters/async_rmq.py",
       "source_location": "L99",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_aethon_idempotent_consumer_adapters_async_rmq_py",
-      "target": "adapters_async_rmq_handle",
-      "confidence_score": 1.0
+      "target": "adapters_async_rmq_handle"
     },
     {
       "relation": "rationale_for",
@@ -7421,9 +7421,9 @@
       "source_file": "src/aethon_idempotent_consumer/adapters/async_rmq.py",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "adapters_async_rmq_rationale_1",
-      "target": "src_aethon_idempotent_consumer_adapters_async_rmq_py",
-      "confidence_score": 1.0
+      "target": "src_aethon_idempotent_consumer_adapters_async_rmq_py"
     },
     {
       "relation": "method",
@@ -7431,9 +7431,9 @@
       "source_file": "src/aethon_idempotent_consumer/adapters/async_rmq.py",
       "source_location": "L58",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "adapters_async_rmq_asyncmessagehandler",
-      "target": "adapters_async_rmq_asyncmessagehandler_init",
-      "confidence_score": 1.0
+      "target": "adapters_async_rmq_asyncmessagehandler_init"
     },
     {
       "relation": "method",
@@ -7441,9 +7441,9 @@
       "source_file": "src/aethon_idempotent_consumer/adapters/async_rmq.py",
       "source_location": "L107",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "adapters_async_rmq_asyncmessagehandler",
-      "target": "adapters_async_rmq_asyncmessagehandler_on_failure",
-      "confidence_score": 1.0
+      "target": "adapters_async_rmq_asyncmessagehandler_on_failure"
     },
     {
       "relation": "method",
@@ -7451,9 +7451,9 @@
       "source_file": "src/aethon_idempotent_consumer/adapters/async_rmq.py",
       "source_location": "L119",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "adapters_async_rmq_asyncmessagehandler",
-      "target": "adapters_async_rmq_asyncmessagehandler_call",
-      "confidence_score": 1.0
+      "target": "adapters_async_rmq_asyncmessagehandler_call"
     },
     {
       "relation": "method",
@@ -7461,9 +7461,9 @@
       "source_file": "src/aethon_idempotent_consumer/adapters/async_rmq.py",
       "source_location": "L142",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "adapters_async_rmq_asyncmessagehandler",
-      "target": "adapters_async_rmq_asyncmessagehandler_process",
-      "confidence_score": 1.0
+      "target": "adapters_async_rmq_asyncmessagehandler_process"
     },
     {
       "relation": "rationale_for",
@@ -7471,9 +7471,9 @@
       "source_file": "src/aethon_idempotent_consumer/adapters/async_rmq.py",
       "source_location": "L48",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "adapters_async_rmq_rationale_48",
-      "target": "adapters_async_rmq_asyncmessagehandler",
-      "confidence_score": 1.0
+      "target": "adapters_async_rmq_asyncmessagehandler"
     },
     {
       "relation": "rationale_for",
@@ -7481,9 +7481,9 @@
       "source_file": "src/aethon_idempotent_consumer/adapters/async_rmq.py",
       "source_location": "L64",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "adapters_async_rmq_rationale_64",
-      "target": "adapters_async_rmq_asyncmessagehandler_init",
-      "confidence_score": 1.0
+      "target": "adapters_async_rmq_asyncmessagehandler_init"
     },
     {
       "relation": "calls",
@@ -7492,9 +7492,9 @@
       "source_file": "src/aethon_idempotent_consumer/adapters/async_rmq.py",
       "source_location": "L207",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "adapters_async_rmq_asyncmessagehandler_process",
-      "target": "adapters_async_rmq_handle",
-      "confidence_score": 1.0
+      "target": "adapters_async_rmq_handle"
     },
     {
       "relation": "calls",
@@ -7503,9 +7503,9 @@
       "source_file": "src/aethon_idempotent_consumer/adapters/async_rmq.py",
       "source_location": "L210",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "adapters_async_rmq_asyncmessagehandler_process",
-      "target": "adapters_async_rmq_asyncmessagehandler_on_failure",
-      "confidence_score": 1.0
+      "target": "adapters_async_rmq_asyncmessagehandler_on_failure"
     },
     {
       "relation": "rationale_for",
@@ -7513,9 +7513,9 @@
       "source_file": "src/aethon_idempotent_consumer/adapters/async_rmq.py",
       "source_location": "L110",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "adapters_async_rmq_rationale_110",
-      "target": "adapters_async_rmq_asyncmessagehandler_on_failure",
-      "confidence_score": 1.0
+      "target": "adapters_async_rmq_asyncmessagehandler_on_failure"
     },
     {
       "relation": "calls",
@@ -7524,9 +7524,9 @@
       "source_file": "src/aethon_idempotent_consumer/adapters/async_rmq.py",
       "source_location": "L137",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "adapters_async_rmq_asyncmessagehandler_call",
-      "target": "adapters_async_rmq_asyncmessagehandler_process",
-      "confidence_score": 1.0
+      "target": "adapters_async_rmq_asyncmessagehandler_process"
     },
     {
       "relation": "rationale_for",
@@ -7534,9 +7534,9 @@
       "source_file": "src/aethon_idempotent_consumer/adapters/async_rmq.py",
       "source_location": "L120",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "adapters_async_rmq_rationale_120",
-      "target": "adapters_async_rmq_asyncmessagehandler_call",
-      "confidence_score": 1.0
+      "target": "adapters_async_rmq_asyncmessagehandler_call"
     },
     {
       "relation": "rationale_for",
@@ -7544,9 +7544,9 @@
       "source_file": "src/aethon_idempotent_consumer/adapters/async_rmq.py",
       "source_location": "L143",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "adapters_async_rmq_rationale_143",
-      "target": "adapters_async_rmq_asyncmessagehandler_process",
-      "confidence_score": 1.0
+      "target": "adapters_async_rmq_asyncmessagehandler_process"
     },
     {
       "relation": "rationale_for",
@@ -7634,9 +7634,9 @@
       "source_file": "src/aethon_idempotent_consumer/adapters/stream.py",
       "source_location": "L30",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "adapters_stream_rationale_30",
-      "target": "adapters_stream_streamhandler",
-      "confidence_score": 1.0
+      "target": "adapters_stream_streamhandler"
     },
     {
       "relation": "rationale_for",
@@ -7654,9 +7654,9 @@
       "source_file": "src/aethon_idempotent_consumer/adapters/stream.py",
       "source_location": "L40",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "adapters_stream_rationale_40",
-      "target": "adapters_stream_streamhandler_init",
-      "confidence_score": 1.0
+      "target": "adapters_stream_streamhandler_init"
     },
     {
       "relation": "rationale_for",
@@ -7696,9 +7696,9 @@
       "source_file": "src/aethon_idempotent_consumer/adapters/stream.py",
       "source_location": "L74",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "adapters_stream_rationale_74",
-      "target": "adapters_stream_streamhandler_on_failure",
-      "confidence_score": 1.0
+      "target": "adapters_stream_streamhandler_on_failure"
     },
     {
       "relation": "rationale_for",
@@ -7716,9 +7716,9 @@
       "source_file": "src/aethon_idempotent_consumer/adapters/stream.py",
       "source_location": "L87",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "adapters_stream_rationale_87",
-      "target": "adapters_stream_streamhandler_process_message",
-      "confidence_score": 1.0
+      "target": "adapters_stream_streamhandler_process_message"
     },
     {
       "relation": "rationale_for",
@@ -7736,9 +7736,9 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "changelog_md",
-      "target": "idempotent_consumer_changelog_changelog",
-      "confidence_score": 1.0
+      "target": "idempotent_consumer_changelog_changelog"
     },
     {
       "relation": "contains",
@@ -7746,9 +7746,9 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "idempotent_consumer_changelog_changelog",
-      "target": "idempotent_consumer_changelog_0_2_0_2026_06_01",
-      "confidence_score": 1.0
+      "target": "idempotent_consumer_changelog_0_2_0_2026_06_01"
     },
     {
       "relation": "contains",
@@ -7756,9 +7756,9 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L42",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "idempotent_consumer_changelog_changelog",
-      "target": "idempotent_consumer_changelog_0_1_0_2026_05_31",
-      "confidence_score": 1.0
+      "target": "idempotent_consumer_changelog_0_1_0_2026_05_31"
     },
     {
       "relation": "contains",
@@ -7766,9 +7766,9 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L9",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "idempotent_consumer_changelog_0_2_0_2026_06_01",
-      "target": "idempotent_consumer_changelog_added",
-      "confidence_score": 1.0
+      "target": "idempotent_consumer_changelog_added"
     },
     {
       "relation": "contains",
@@ -7776,9 +7776,9 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L32",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "idempotent_consumer_changelog_0_2_0_2026_06_01",
-      "target": "idempotent_consumer_changelog_fixed",
-      "confidence_score": 1.0
+      "target": "idempotent_consumer_changelog_fixed"
     },
     {
       "relation": "contains",
@@ -7786,9 +7786,9 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L44",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "idempotent_consumer_changelog_0_1_0_2026_05_31",
-      "target": "idempotent_consumer_changelog_added_44",
-      "confidence_score": 1.0
+      "target": "idempotent_consumer_changelog_added_44"
     },
     {
       "relation": "contains",
@@ -7796,9 +7796,9 @@
       "source_file": "README.md",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "readme_md",
-      "target": "idempotent_consumer_readme_aethon_idempotent_consumer",
-      "confidence_score": 1.0
+      "target": "idempotent_consumer_readme_aethon_idempotent_consumer"
     },
     {
       "relation": "contains",
@@ -7806,9 +7806,9 @@
       "source_file": "README.md",
       "source_location": "L9",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "idempotent_consumer_readme_aethon_idempotent_consumer",
-      "target": "idempotent_consumer_readme_what_breaks_without_this",
-      "confidence_score": 1.0
+      "target": "idempotent_consumer_readme_what_breaks_without_this"
     },
     {
       "relation": "contains",
@@ -7816,9 +7816,9 @@
       "source_file": "README.md",
       "source_location": "L16",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "idempotent_consumer_readme_aethon_idempotent_consumer",
-      "target": "idempotent_consumer_readme_how_do_i_use_it",
-      "confidence_score": 1.0
+      "target": "idempotent_consumer_readme_how_do_i_use_it"
     },
     {
       "relation": "contains",
@@ -7826,9 +7826,9 @@
       "source_file": "README.md",
       "source_location": "L109",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "idempotent_consumer_readme_aethon_idempotent_consumer",
-      "target": "idempotent_consumer_readme_how_does_it_work",
-      "confidence_score": 1.0
+      "target": "idempotent_consumer_readme_how_does_it_work"
     },
     {
       "relation": "contains",
@@ -7836,9 +7836,9 @@
       "source_file": "README.md",
       "source_location": "L160",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "idempotent_consumer_readme_aethon_idempotent_consumer",
-      "target": "idempotent_consumer_readme_api_summary",
-      "confidence_score": 1.0
+      "target": "idempotent_consumer_readme_api_summary"
     },
     {
       "relation": "contains",
@@ -7846,9 +7846,9 @@
       "source_file": "README.md",
       "source_location": "L186",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "idempotent_consumer_readme_aethon_idempotent_consumer",
-      "target": "idempotent_consumer_readme_error_handling",
-      "confidence_score": 1.0
+      "target": "idempotent_consumer_readme_error_handling"
     },
     {
       "relation": "contains",
@@ -7856,9 +7856,9 @@
       "source_file": "README.md",
       "source_location": "L199",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "idempotent_consumer_readme_aethon_idempotent_consumer",
-      "target": "idempotent_consumer_readme_configuration",
-      "confidence_score": 1.0
+      "target": "idempotent_consumer_readme_configuration"
     },
     {
       "relation": "contains",
@@ -7866,9 +7866,9 @@
       "source_file": "README.md",
       "source_location": "L206",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "idempotent_consumer_readme_aethon_idempotent_consumer",
-      "target": "idempotent_consumer_readme_dependencies",
-      "confidence_score": 1.0
+      "target": "idempotent_consumer_readme_dependencies"
     },
     {
       "relation": "contains",
@@ -7876,9 +7876,9 @@
       "source_file": "README.md",
       "source_location": "L217",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "idempotent_consumer_readme_aethon_idempotent_consumer",
-      "target": "idempotent_consumer_readme_references",
-      "confidence_score": 1.0
+      "target": "idempotent_consumer_readme_references"
     },
     {
       "relation": "contains",
@@ -7886,9 +7886,9 @@
       "source_file": "README.md",
       "source_location": "L18",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "idempotent_consumer_readme_how_do_i_use_it",
-      "target": "idempotent_consumer_readme_rabbitmq_sync_pika",
-      "confidence_score": 1.0
+      "target": "idempotent_consumer_readme_rabbitmq_sync_pika"
     },
     {
       "relation": "contains",
@@ -7896,9 +7896,9 @@
       "source_file": "README.md",
       "source_location": "L51",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "idempotent_consumer_readme_how_do_i_use_it",
-      "target": "idempotent_consumer_readme_rabbitmq_async_aio_pika",
-      "confidence_score": 1.0
+      "target": "idempotent_consumer_readme_rabbitmq_async_aio_pika"
     },
     {
       "relation": "contains",
@@ -7906,9 +7906,9 @@
       "source_file": "README.md",
       "source_location": "L78",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "idempotent_consumer_readme_how_do_i_use_it",
-      "target": "idempotent_consumer_readme_redis_streams",
-      "confidence_score": 1.0
+      "target": "idempotent_consumer_readme_redis_streams"
     },
     {
       "relation": "contains",
@@ -7916,9 +7916,9 @@
       "source_file": "README.md",
       "source_location": "L20",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "idempotent_consumer_readme_rabbitmq_sync_pika",
-      "target": "idempotent_consumer_readme_codeblock_1",
-      "confidence_score": 1.0
+      "target": "idempotent_consumer_readme_codeblock_1"
     },
     {
       "relation": "contains",
@@ -7926,9 +7926,9 @@
       "source_file": "README.md",
       "source_location": "L53",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "idempotent_consumer_readme_rabbitmq_async_aio_pika",
-      "target": "idempotent_consumer_readme_codeblock_2",
-      "confidence_score": 1.0
+      "target": "idempotent_consumer_readme_codeblock_2"
     },
     {
       "relation": "contains",
@@ -7936,9 +7936,9 @@
       "source_file": "README.md",
       "source_location": "L80",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "idempotent_consumer_readme_redis_streams",
-      "target": "idempotent_consumer_readme_codeblock_3",
-      "confidence_score": 1.0
+      "target": "idempotent_consumer_readme_codeblock_3"
     },
     {
       "relation": "contains",
@@ -7946,9 +7946,9 @@
       "source_file": "README.md",
       "source_location": "L111",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "idempotent_consumer_readme_how_does_it_work",
-      "target": "idempotent_consumer_readme_codeblock_4",
-      "confidence_score": 1.0
+      "target": "idempotent_consumer_readme_codeblock_4"
     },
     {
       "relation": "contains",
@@ -7956,9 +7956,9 @@
       "source_file": "README.md",
       "source_location": "L130",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "idempotent_consumer_readme_how_does_it_work",
-      "target": "idempotent_consumer_readme_core_gate_function",
-      "confidence_score": 1.0
+      "target": "idempotent_consumer_readme_core_gate_function"
     },
     {
       "relation": "contains",
@@ -7966,9 +7966,9 @@
       "source_file": "README.md",
       "source_location": "L143",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "idempotent_consumer_readme_how_does_it_work",
-      "target": "idempotent_consumer_readme_atomic_cleanup",
-      "confidence_score": 1.0
+      "target": "idempotent_consumer_readme_atomic_cleanup"
     },
     {
       "relation": "contains",
@@ -7976,9 +7976,9 @@
       "source_file": "README.md",
       "source_location": "L149",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "idempotent_consumer_readme_how_does_it_work",
-      "target": "idempotent_consumer_readme_transport_adapters",
-      "confidence_score": 1.0
+      "target": "idempotent_consumer_readme_transport_adapters"
     },
     {
       "relation": "contains",
@@ -7986,9 +7986,9 @@
       "source_file": "README.md",
       "source_location": "L162",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "idempotent_consumer_readme_api_summary",
-      "target": "idempotent_consumer_readme_core_core_py",
-      "confidence_score": 1.0
+      "target": "idempotent_consumer_readme_core_core_py"
     },
     {
       "relation": "contains",
@@ -7996,9 +7996,9 @@
       "source_file": "README.md",
       "source_location": "L172",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "idempotent_consumer_readme_api_summary",
-      "target": "idempotent_consumer_readme_context_context_py",
-      "confidence_score": 1.0
+      "target": "idempotent_consumer_readme_context_context_py"
     },
     {
       "relation": "contains",
@@ -8006,9 +8006,9 @@
       "source_file": "README.md",
       "source_location": "L178",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "idempotent_consumer_readme_api_summary",
-      "target": "idempotent_consumer_readme_adapters",
-      "confidence_score": 1.0
+      "target": "idempotent_consumer_readme_adapters"
     },
     {
       "relation": "contains",
@@ -8016,11 +8016,11 @@
       "source_file": "README.md",
       "source_location": "L211",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "idempotent_consumer_readme_dependencies",
-      "target": "idempotent_consumer_readme_optional",
-      "confidence_score": 1.0
+      "target": "idempotent_consumer_readme_optional"
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "ded218575b153741f5b330a68e7b53e9ac17c984"
+  "built_at_commit": "3ba2872de49f5f05367de1fcb6265ca5414bbb94"
 }
