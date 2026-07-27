@@ -10,7 +10,6 @@ from aethon_idempotent_consumer.adapters.async_stream import AsyncStreamHandler
 from aethon_idempotent_consumer.context import HandlerContext
 from aethon_idempotent_consumer.core import MAX_RETRIES, DLQRequired
 
-
 # --- Concrete test subclasses ---
 
 
