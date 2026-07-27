@@ -1,62 +1,70 @@
 {
-  "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_stream_adapter.py": {
+  "/Users/concrain/aethon/infra/sidecar/idempotent-consumer/tests/test_stream_adapter.py": {
     "mtime": 1780425634.3331556,
     "hash": "031e7678a68814d41288c1355af53263"
   },
-  "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_core.py": {
-    "mtime": 1780264068.383535,
-    "hash": "f40e5b7b3613e47e90af0a434d69faca"
+  "/Users/concrain/aethon/infra/sidecar/idempotent-consumer/tests/test_core.py": {
+    "mtime": 1785113584.461503,
+    "hash": "cf1c89b827f590dd9139968b60596fe6"
   },
-  "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_rmq_adapter.py": {
+  "/Users/concrain/aethon/infra/sidecar/idempotent-consumer/tests/test_rmq_adapter.py": {
     "mtime": 1781418775.1081035,
     "hash": "d9339a0705adaf86f9818366c675768a"
   },
-  "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_context.py": {
+  "/Users/concrain/aethon/infra/sidecar/idempotent-consumer/tests/test_context.py": {
     "mtime": 1780425570.9867814,
     "hash": "913419c6a2670507b1fd8a0eeec6f65f"
   },
-  "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_async_rmq_adapter.py": {
+  "/Users/concrain/aethon/infra/sidecar/idempotent-consumer/tests/test_async_rmq_adapter.py": {
     "mtime": 1780425739.6370015,
     "hash": "c67c8407e071c54335a2cff6884370e4"
   },
-  "/Users/concrain/aethon/infra/api/idempotent-consumer/tests/test_integration.py": {
+  "/Users/concrain/aethon/infra/sidecar/idempotent-consumer/tests/test_integration.py": {
     "mtime": 1780264068.3850513,
     "hash": "127369819c8bd51a355402da6e9e4216"
   },
-  "/Users/concrain/aethon/infra/api/idempotent-consumer/src/aethon_idempotent_consumer/__init__.py": {
-    "mtime": 1780425548.6220424,
-    "hash": "df3d1cc42a196026be2cbac408f15266"
+  "/Users/concrain/aethon/infra/sidecar/idempotent-consumer/tests/test_async_stream_adapter.py": {
+    "mtime": 1785113911.7429585,
+    "hash": "67afc745a1a811dd34f3a4831cadf890"
   },
-  "/Users/concrain/aethon/infra/api/idempotent-consumer/src/aethon_idempotent_consumer/core.py": {
-    "mtime": 1781418636.8785944,
-    "hash": "767a608e01d9de12a114df56aac7ce2e"
+  "/Users/concrain/aethon/infra/sidecar/idempotent-consumer/src/aethon_idempotent_consumer/__init__.py": {
+    "mtime": 1785113826.4528596,
+    "hash": "b6f4f10aff0112f15c76e397d2ac7189"
   },
-  "/Users/concrain/aethon/infra/api/idempotent-consumer/src/aethon_idempotent_consumer/context.py": {
+  "/Users/concrain/aethon/infra/sidecar/idempotent-consumer/src/aethon_idempotent_consumer/core.py": {
+    "mtime": 1785113299.9602768,
+    "hash": "25424693cd6d7b715432b0f4c4f8a192"
+  },
+  "/Users/concrain/aethon/infra/sidecar/idempotent-consumer/src/aethon_idempotent_consumer/context.py": {
     "mtime": 1780425448.188054,
     "hash": "43eb881f54a7a8d6b33afc713eec9cec"
   },
-  "/Users/concrain/aethon/infra/api/idempotent-consumer/src/aethon_idempotent_consumer/adapters/rmq.py": {
+  "/Users/concrain/aethon/infra/sidecar/idempotent-consumer/src/aethon_idempotent_consumer/adapters/rmq.py": {
     "mtime": 1781418714.0367122,
     "hash": "ef0b0c28dea4aa6b70fc461fd542a9b1"
   },
-  "/Users/concrain/aethon/infra/api/idempotent-consumer/src/aethon_idempotent_consumer/adapters/async_rmq.py": {
+  "/Users/concrain/aethon/infra/sidecar/idempotent-consumer/src/aethon_idempotent_consumer/adapters/async_rmq.py": {
     "mtime": 1781418724.894722,
     "hash": "0d699a91e27d72a6ffd0b1dae191d511"
   },
-  "/Users/concrain/aethon/infra/api/idempotent-consumer/src/aethon_idempotent_consumer/adapters/__init__.py": {
+  "/Users/concrain/aethon/infra/sidecar/idempotent-consumer/src/aethon_idempotent_consumer/adapters/__init__.py": {
     "mtime": 1780263817.4539678,
     "hash": "ac9206d67ba982638e79df6b3ffa7a58"
   },
-  "/Users/concrain/aethon/infra/api/idempotent-consumer/src/aethon_idempotent_consumer/adapters/stream.py": {
+  "/Users/concrain/aethon/infra/sidecar/idempotent-consumer/src/aethon_idempotent_consumer/adapters/stream.py": {
     "mtime": 1781418720.1381934,
     "hash": "43ba9fa045147159335ed35ee269edd3"
   },
-  "/Users/concrain/aethon/infra/api/idempotent-consumer/CHANGELOG.md": {
-    "mtime": 1781461779.311487,
-    "hash": "4492093d0733c1940a4455f6d6107548"
+  "/Users/concrain/aethon/infra/sidecar/idempotent-consumer/src/aethon_idempotent_consumer/adapters/async_stream.py": {
+    "mtime": 1785113331.2378173,
+    "hash": "f19c22aab2c5e09e97ccfca6fe40880d"
   },
-  "/Users/concrain/aethon/infra/api/idempotent-consumer/README.md": {
-    "mtime": 1781461707.1257117,
-    "hash": "05ab71ba0762ea3392669f52e449ecd2"
+  "/Users/concrain/aethon/infra/sidecar/idempotent-consumer/CHANGELOG.md": {
+    "mtime": 1785114221.7333512,
+    "hash": "a28463173b312377f9bcd6cc552a892e"
+  },
+  "/Users/concrain/aethon/infra/sidecar/idempotent-consumer/README.md": {
+    "mtime": 1785114210.8795614,
+    "hash": "ac8cd96d9040c8f34bcdfad0f9c6c383"
   }
 }

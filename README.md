@@ -106,6 +106,35 @@ result = handler.process_message(
 )
 ```
 
+### Redis Streams (async)
+
+```python
+from aethon_idempotent_consumer import AsyncStreamHandler, HandlerContext
+
+
+class MyAsyncStreamHandler(AsyncStreamHandler):
+    @property
+    def expected_state(self) -> str:
+        return "in_progress"
+
+    async def handle(self, ctx: HandlerContext) -> None:
+        print(f"Event: {ctx.message}")
+
+
+handler = MyAsyncStreamHandler(
+    redis=async_redis_client,
+    guard_fn=async_guard,  # Callable[[str], Awaitable[bool]]
+)
+
+# Returns True/False; raises DLQRequired on budget exhaustion:
+result = await handler.process_message(
+    story_id="DEV-42",
+    trace_id="abc-123",
+    hash_key="state:story:DEV-42",
+    event={"step": "lint", "sha": "abc123"},
+)
+```
+
 ## How does it work?
 
 ```mermaid
@@ -152,7 +181,8 @@ to be redelivered while tracking how many retries have occurred.
 |---------|-------|-----------|----------|
 | `rmq.py` | `MessageHandler` | pika (sync RabbitMQ) | `channel.basic_ack/nack` |
 | `async_rmq.py` | `AsyncMessageHandler` | aio_pika (async RabbitMQ) | `message.ack/nack` |
-| `stream.py` | `StreamHandler` | Redis Streams | Returns `True/False`, raises `DLQRequired` |
+| `stream.py` | `StreamHandler` | Redis Streams (sync) | Returns `True/False`, raises `DLQRequired` |
+| `async_stream.py` | `AsyncStreamHandler` | Redis Streams (async) | Returns `True/False`, raises `DLQRequired` |
 
 All three adapters enforce the same gate sequence. The Template Method pattern
 in each ABC ensures no subclass can skip the idempotency guard.
@@ -166,6 +196,9 @@ in each ABC ensures no subclass can skip the idempotency guard.
 | `idempotent_consumer()` | function | Full gate: validate, dedup, guard, snapshot |
 | `check_retry_budget()` | function | Returns `True` if retry count < `MAX_RETRIES` |
 | `cleanup_and_increment()` | function | Atomic Lua: delete dedup key + increment retry counter |
+| `async_idempotent_consumer()` | async function | Async full gate: validate, dedup, guard, snapshot |
+| `async_check_retry_budget()` | async function | Async retry budget check |
+| `async_cleanup_and_increment()` | async function | Async atomic Lua cleanup |
 | `DLQRequired` | exception | Raised when a message must route to the dead-letter queue |
 | `MAX_RETRIES` | constant | Retry budget limit (3) |
 
@@ -181,7 +214,8 @@ in each ABC ensures no subclass can skip the idempotency guard.
 |--------|------|-------------|
 | `MessageHandler` | ABC | Sync RabbitMQ handler with `process_message()` |
 | `AsyncMessageHandler` | ABC | Async aio_pika handler with `__call__()` Template Method |
-| `StreamHandler` | ABC | Redis Streams handler with `process_message()` |
+| `StreamHandler` | ABC | Sync Redis Streams handler with `process_message()` |
+| `AsyncStreamHandler` | ABC | Async Redis Streams handler with `process_message()` |
 
 ## Error handling
 
@@ -218,4 +252,5 @@ in each ABC ensures no subclass can skip the idempotency guard.
 
 - ADR-059: Idempotent consumer gate design
 - HANDOFF-02 / HANDOFF-02a: Implementation handoffs
+- EPIC-PSI-04: AsyncStreamHandler ABC + async core functions
 - Graphify report: `graphify-out/GRAPH_REPORT.md`

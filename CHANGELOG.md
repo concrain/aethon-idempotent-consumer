@@ -4,6 +4,21 @@ All notable changes to `aethon-idempotent-consumer` will be documented in this
 file. Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.3.0] - 2026-07-26
+
+### Added
+- `AsyncStreamHandler` ABC for async Redis Stream consumers
+  (`adapters/async_stream.py`). Async `process_message()` enforces full
+  idempotency gate (retry budget, dedup, guard, snapshot) before `handle()`.
+  Keyword-only constructor matching `AsyncMessageHandler` convention.
+  `guard_fn` is `Callable[[str], Awaitable[bool]]` (always async).
+- `async_idempotent_consumer()` -- async equivalent of `idempotent_consumer()`.
+  Full gate with `await` for SETNX, guard_fn, HGETALL.
+- `async_check_retry_budget()` -- async equivalent of `check_retry_budget()`.
+- `async_cleanup_and_increment()` -- async equivalent of `cleanup_and_increment()`.
+- All four new symbols exported from package `__init__.py` and re-exported
+  through `aethon-chassis` v1.2.0.
+
 ## [0.2.0] - 2026-06-01
 
 ### Added
