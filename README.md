@@ -8,18 +8,22 @@ consumers: [infra/sidecar/chassis, infra/sidecar/stream-consumer]
 
 # aethon-idempotent-consumer
 
-Consume-side idempotency guards for the aethon pipeline. Every message handler
+Transport-agnostic consume-side idempotency pattern. Every message handler
 runs through a strict gate sequence (validate, dedup, guard, snapshot) before
-business logic executes. Retry budget enforcement and atomic cleanup prevent
-infinite requeue loops and ensure poisoned messages route to the dead-letter
+business logic executes. The core is pure pattern -- it knows nothing about
+RabbitMQ or Redis Streams. Adapters (stream-consumer, chassis) provide the
+transport-specific ACK/NACK logic. Retry budget enforcement and atomic cleanup
+prevent infinite requeue loops and route poisoned messages to the dead-letter
 queue.
 
 ## What breaks without this?
 
-Without this package, duplicate RabbitMQ or Redis Stream messages cause handlers
-to execute twice (double state transitions, double GitLab API calls). Missing
-retry budgets cause poison messages to requeue infinitely. Missing state guards
-allow handlers to act on stale or wrong-state data.
+Without this package, duplicate messages cause handlers to execute twice (double
+state transitions, double GitLab API calls). Missing retry budgets cause poison
+messages to requeue infinitely. Missing state guards allow handlers to act on
+stale or wrong-state data. The pattern is transport-agnostic -- the same dedup,
+guard, and snapshot logic applies regardless of whether messages arrive via
+RabbitMQ, Redis Streams, or any future transport.
 
 ## How do I use it?
 
