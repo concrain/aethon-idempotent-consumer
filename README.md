@@ -1,3 +1,11 @@
+---
+module: infra/sidecar/idempotent-consumer
+type: library
+owner: god-node
+depends: [infra/sidecar/redis]
+consumers: [infra/sidecar/chassis, infra/sidecar/stream-consumer]
+---
+
 # aethon-idempotent-consumer
 
 Consume-side idempotency guards for the aethon pipeline. Every message handler
