@@ -2,8 +2,8 @@
 module: infra/sidecar/idempotent-consumer
 type: library
 owner: god-node
-depends: [infra/sidecar/redis]
-consumers: [infra/sidecar/chassis, infra/sidecar/stream-consumer]
+depends: []
+consumers: [infra/sidecar/chassis]
 last-verified: 2026-08-06
 ---
 
@@ -25,6 +25,22 @@ messages to requeue infinitely. Missing state guards allow handlers to act on
 stale or wrong-state data. The pattern is transport-agnostic -- the same dedup,
 guard, and snapshot logic applies regardless of whether messages arrive via
 RabbitMQ, Redis Streams, or any future transport.
+
+## Install
+
+Add as a path dependency in the consuming package's `pixi.toml`:
+
+```toml
+[pypi-dependencies]
+aethon-idempotent-consumer = { path = "../idempotent-consumer", editable = true }
+```
+
+Or via the `aethon-chassis` re-export (recommended for services):
+
+```toml
+[pypi-dependencies]
+aethon-chassis = { path = "../chassis", editable = true }
+```
 
 ## How do I use it?
 
