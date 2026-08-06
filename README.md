@@ -4,6 +4,7 @@ type: library
 owner: god-node
 depends: [infra/sidecar/redis]
 consumers: [infra/sidecar/chassis, infra/sidecar/stream-consumer]
+last-verified: 2026-08-06
 ---
 
 # aethon-idempotent-consumer
@@ -196,7 +197,7 @@ to be redelivered while tracking how many retries have occurred.
 | `stream.py` | `StreamHandler` | Redis Streams (sync) | Returns `True/False`, raises `DLQRequired` |
 | `async_stream.py` | `AsyncStreamHandler` | Redis Streams (async) | Returns `True/False`, raises `DLQRequired` |
 
-All three adapters enforce the same gate sequence. The Template Method pattern
+All four adapters enforce the same gate sequence. The Template Method pattern
 in each ABC ensures no subclass can skip the idempotency guard.
 
 ## API summary
