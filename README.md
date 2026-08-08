@@ -283,3 +283,6 @@ in each ABC ensures no subclass can skip the idempotency guard.
 - HANDOFF-02 / HANDOFF-02a: Implementation handoffs
 - EPIC-PSI-04: AsyncStreamHandler ABC + async core functions
 - Graphify report: `graphify-out/GRAPH_REPORT.md`
+
+
+Last verified: 2026-08-08
