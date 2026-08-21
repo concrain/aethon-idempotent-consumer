@@ -4,6 +4,7 @@ type: library
 owner: god-node
 depends: []
 consumers: [infra/sidecar/chassis]
+related: [brain:rule:idempotent-consumption, brain:arch:distributed-patterns]
 last-verified: 2026-08-06
 ---
 
