@@ -11,7 +11,7 @@ aethon-idempotent-consumer = { path = ".", editable = true }
 redis = "==7.4.0"
 
 [tasks]
-test = "pytest tests/ -v --cov=aethon_idempotent_consumer --cov-report=term-missing --cov-fail-under=95"
+test = "pytest tests/ -v --cov=aethon_idempotent_consumer --cov-report=term-missing --cov-report=json --cov-fail-under=95"
 lint = "ruff check src/ tests/"
 typecheck = "pyright src/"
 
