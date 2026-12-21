@@ -42,12 +42,12 @@ class DLQRequired(Exception):
 
 def _dedup_key(story_id: str, trace_id: str) -> str:
     """Story-scoped dedup key with hash tag for cluster slot."""
-    return f"seen:processed:{{{story_id}}}:{trace_id}"
+    return f"session:seen:{{{story_id}}}:{trace_id}"
 
 
 def _retry_key(story_id: str, trace_id: str) -> str:
     """Story-scoped retry counter with hash tag for cluster slot."""
-    return f"seen:retry:{{{story_id}}}:{trace_id}"
+    return f"session:retry:{{{story_id}}}:{trace_id}"
 
 
 def check_retry_budget(
