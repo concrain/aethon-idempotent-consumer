@@ -287,3 +287,7 @@ in each ABC ensures no subclass can skip the idempotency guard.
 
 
 Last verified: 2026-08-24
+
+## License
+
+MIT. See [LICENSE](LICENSE).
