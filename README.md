@@ -54,7 +54,7 @@ flowchart TD
     budget -- no --> dlq[dead-letter]
     budget -- yes --> val{story_id, trace_id valid?}
     val -- no --> err[TypeError / ValueError]
-    val -- yes --> dedup{"SET NX seen:{story}:{trace}, 7 d"}
+    val -- yes --> dedup{"SET NX seen:story:trace · 7 d TTL"}
     dedup -- already seen --> skip[ACK · return False]
     dedup -- new --> guard{"guard_fn(story_id)?"}
     guard -- no --> skip
